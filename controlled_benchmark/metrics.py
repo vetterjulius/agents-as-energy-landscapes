@@ -32,7 +32,7 @@ class EpisodeRecord:
     kappa_norm: float
     theta_diff_norm: float
     theta_norm: float = 0.0
-    # Per-episode adaptation delta norms (0.0 at episode 0 — no prior state)
+    # No prior state exists at episode 0, so adaptation deltas are zero.
     delta_kappa_norm: float = 0.0
     delta_theta_norm: float = 0.0
 
@@ -114,11 +114,9 @@ def compute_cumulative_excess_energy(
 class TrajectorySummary:
     """Summary metrics over a multi-episode scenario trajectory."""
 
-    # PRIMARY metric — Post-Perturbation Excess Energy over first post_ppee_window episodes
     ppee_10: float
 
-    # SECONDARY metrics
-    cumulative_excess_energy: float  # CEE over full post-perturbation horizon
+    cumulative_excess_energy: float
     perf_drop: float
     recovery_time: float
     pre_base_energy: float
@@ -130,10 +128,10 @@ class TrajectorySummary:
     stability: float
     adaptation_magnitude_kappa: float
     adaptation_magnitude_theta: float
-    # Mechanism metrics: Δ‖κ‖ and Δ‖Θ‖ from perturb_episode to perturb_episode+10
+    # State-norm changes from perturb_episode to perturb_episode + 10.
     kappa_change_post: float
     theta_change_post: float
-    mean_co_assignment_conflicts: float  # renamed from mean_constraint_violations
+    mean_co_assignment_conflicts: float
     total_energy_evaluations: int
     total_runtime_sec: float
     termination_reasons_summary: str
@@ -145,13 +143,11 @@ class TrajectorySummary:
     recovery_window: int = RECOVERY_WINDOW
     evaluation_landscape_id: str = "external_ground_truth"
 
-    # Legacy alias so that existing callers that read cumulative_regret still work
     @property
     def cumulative_regret(self) -> float:
         """Legacy alias for cumulative_excess_energy. New code should use cumulative_excess_energy."""
         return self.cumulative_excess_energy
 
-    # Legacy alias for mean_co_assignment_conflicts
     @property
     def mean_constraint_violations(self) -> float:
         """Legacy alias. New code should use mean_co_assignment_conflicts."""
@@ -180,7 +176,6 @@ def compute_constraint_violations(problem_C: torch.Tensor, X: torch.Tensor) -> f
     return float(conflicts.sum().item())
 
 
-# Preferred alias for new code — identical computation, clearer semantics
 compute_co_assignment_conflicts = compute_constraint_violations
 
 
@@ -244,46 +239,37 @@ def compute_trajectory_summary(
     external_energies = np.array([r.external_energy for r in records])
     internal_energies = np.array([r.internal_energy for r in records])
 
-    # Pre-perturbation baseline window
     pre_start = max(0, perturb_episode - pre_window)
     pre_end = max(1, perturb_episode)
     pre_base = float(np.mean(external_energies[pre_start:pre_end]))
 
-    # Post-perturbation late window
     post_start = max(perturb_episode, total_episodes - post_window)
     post_base = float(np.mean(external_energies[post_start:]))
 
-    # Immediate performance drop at perturbation
     ep_pre_idx = max(0, perturb_episode - 1)
     ep_post_idx = min(total_episodes - 1, perturb_episode)
     perf_drop = float(max(0.0, external_energies[ep_post_idx] - external_energies[ep_pre_idx]))
 
-    # Determine solver-independent reference energy and threshold
     if reference_energy is not None:
         ref_e = float(reference_energy)
         ref_meth = str(reference_method or "exact_optimal")
     else:
-        # Fallback if no reference is explicitly passed:
-        # Use pre-perturbation baseline (NEVER solver's own post_base!)
+        # Keep the fallback solver-independent; never use the solver's post-perturbation energy.
         ref_e = pre_base
         ref_meth = "pre_perturbation_baseline"
 
     target = compute_recovery_threshold(ref_e)
 
-    # PRIMARY Metric: PPEE over first post_ppee_window post-perturbation episodes
     ppee = compute_ppee(records, perturb_episode, post_ppee_window, ref_e)
 
-    # Secondary Metric: cumulative excess energy over entire post-perturbation horizon
     cee = compute_cumulative_excess_energy(records, perturb_episode, ref_e)
 
-    # Secondary Metric: recovery_time with 3-consecutive-episodes stability window
     recovery_time = float(total_episodes - perturb_episode)
     max_search_offset = total_episodes - perturb_episode - recovery_window + 1
 
     if max_search_offset > 0:
         for offset in range(max_search_offset):
             ep = perturb_episode + offset
-            # Verify stability across recovery_window consecutive episodes
             if all(external_energies[ep + w] <= target for w in range(recovery_window)):
                 recovery_time = float(offset)
                 break
@@ -293,14 +279,11 @@ def compute_trajectory_summary(
         if rem > 0 and all(external_energies[perturb_episode + w] <= target for w in range(rem)):
             recovery_time = 0.0
 
-    # Secondary Metric: late-window convergence (energy std in late episodes)
     convergence = float(np.std(external_energies[post_start:]))
 
-    # Secondary Metric: late-window stability (mean reconfiguration cost)
     reconfigs = [r.reconfig_cost for r in records[post_start:]]
     stability = float(np.mean(reconfigs)) if reconfigs else 0.0
 
-    # Final magnitudes (from last record)
     last_record = records[-1]
     adaptation_magnitude_kappa = last_record.kappa_norm
     adaptation_magnitude_theta = last_record.theta_norm
@@ -318,7 +301,6 @@ def compute_trajectory_summary(
     kappa_change_post = float(kappa_change_post)
     theta_change_post = float(theta_change_post)
 
-    # Aggregate solver statistics
     total_evals = sum(r.energy_evaluations for r in records)
     total_runtime = sum(r.runtime_sec for r in records)
     mean_conflicts = float(np.mean([r.constraint_violations for r in records]))

@@ -32,9 +32,7 @@ from controlled_benchmark.solvers import (
 from landscape import Landscape, LandscapeState, ProblemContext
 
 
-# ---------------------------------------------------------------------------
 # Requirement 1: Same seed -> same generated problem instance
-# ---------------------------------------------------------------------------
 def test_same_seed_generates_same_problem_instance():
     for gen_fn in [
         generate_stationary_episode,
@@ -59,9 +57,7 @@ def test_same_seed_generates_same_problem_instance():
 
 
 
-# ---------------------------------------------------------------------------
 # Requirement 3: Compared methods receive the same scenario trajectory
-# ---------------------------------------------------------------------------
 def test_compared_methods_receive_same_scenario_trajectory():
     traj_a = generate_scenario_trajectory(
         scenario_id="Task Shift",
@@ -93,9 +89,7 @@ def test_compared_methods_receive_same_scenario_trajectory():
         assert torch.equal(traj_a[ep].interaction_graph, traj_b[ep].interaction_graph)
 
 
-# ---------------------------------------------------------------------------
 # Requirement 4: Static and adaptive runs differ only in intended landscape
-# ---------------------------------------------------------------------------
 def test_static_and_adaptive_runs_differ_only_in_intended_landscape():
     cfg = BenchmarkConfig.quick_mode(seeds=[42], num_episodes=4, perturb_episode=2)
     runner = ControlledBenchmarkRunner(cfg)
@@ -138,9 +132,7 @@ def test_static_and_adaptive_runs_differ_only_in_intended_landscape():
     assert records_adapt[-1].kappa_norm > 0.0
 
 
-# ---------------------------------------------------------------------------
 # Requirement 5: All stochastic solvers respect the energy-evaluation budget
-# ---------------------------------------------------------------------------
 @pytest.mark.parametrize("budget", [5, 20, 50, 100])
 def test_all_stochastic_solvers_respect_energy_evaluation_budget(budget):
     inst = generate_stationary_episode(episode=0, seed=42, perturb_episode=5, N=3, M=6, d=4)
@@ -171,9 +163,7 @@ def test_all_stochastic_solvers_respect_energy_evaluation_budget(budget):
         b_land_sa.evaluate(initial_X)
 
 
-# ---------------------------------------------------------------------------
 # Requirement 6: No hidden warm start exists unless explicitly configured
-# ---------------------------------------------------------------------------
 def test_no_hidden_warm_start():
     cfg = BenchmarkConfig.quick_mode()
     runner = ControlledBenchmarkRunner(cfg)
@@ -188,9 +178,7 @@ def test_no_hidden_warm_start():
     assert torch.allclose(X_init.sum(dim=0), torch.ones(6))
 
 
-# ---------------------------------------------------------------------------
 # Requirement 7: Every Landscape.evaluate(X) call uses the explicit Landscape
-# ---------------------------------------------------------------------------
 def test_every_evaluate_uses_explicit_landscape():
     inst = generate_stationary_episode(episode=0, seed=42, perturb_episode=5, N=3, M=6, d=4)
     ctx = problem_instance_to_problem_context(inst)
@@ -209,9 +197,7 @@ def test_every_evaluate_uses_explicit_landscape():
     assert budgeted.evaluations_used == 1
 
 
-# ---------------------------------------------------------------------------
 # Requirement 8: Solver cannot mutate the supplied LandscapeState
-# ---------------------------------------------------------------------------
 def test_solver_cannot_mutate_supplied_landscape_state():
     inst = generate_stationary_episode(episode=0, seed=42, perturb_episode=5, N=3, M=6, d=4)
     ctx = problem_instance_to_problem_context(inst)
@@ -240,9 +226,7 @@ def test_solver_cannot_mutate_supplied_landscape_state():
     assert not torch.equal(cloned_state.kappa, landscape.state.kappa)
 
 
-# ---------------------------------------------------------------------------
 # Requirement 9: Results contain seed/problem/solver/landscape metadata
-# ---------------------------------------------------------------------------
 def test_results_contain_seed_problem_solver_landscape_metadata():
     cfg = BenchmarkConfig.quick_mode(
         seeds=[42],
@@ -294,9 +278,7 @@ def test_results_contain_seed_problem_solver_landscape_metadata():
 
 
 
-# ---------------------------------------------------------------------------
 # Requirement 11: Paired result rows can be matched by (problem_id, scenario_id, seed)
-# ---------------------------------------------------------------------------
 def test_paired_result_rows_matched_by_problem_scenario_seed():
     cfg = BenchmarkConfig.quick_mode(
         seeds=[42, 43],
@@ -317,9 +299,7 @@ def test_paired_result_rows_matched_by_problem_scenario_seed():
         assert seed in merged["seed"].values
 
 
-# ---------------------------------------------------------------------------
 # Requirement 12: Primary recovery metric uses the same definition across methods
-# ---------------------------------------------------------------------------
 def test_primary_recovery_metric_definition_consistent():
     # Test formal computation with known synthetic energy sequences
     # Sequence A: recovers at offset 2 (ep 7)

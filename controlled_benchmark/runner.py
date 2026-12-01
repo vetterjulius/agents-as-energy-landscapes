@@ -392,9 +392,7 @@ class ControlledBenchmarkRunner:
                 )
             )
 
-            # The observation from episode t is applied only after all episode-t metrics.
-            # theta_before is the state used to solve episode t; theta_after is the state
-            # produced by X_t and is the state used to solve episode t+1.
+            # Apply episode-t observations only after logging its metrics; the new state is used at t+1.
             previous_state = current_state.clone()
             adaptation_trace: Dict[str, Any] = {}
             if solver_id in ("Conventional Greedy", "conventional_greedy"):
@@ -1020,7 +1018,6 @@ class ControlledBenchmarkRunner:
             b3 = get_cond("adaptive_energy_greedy", "Energy Greedy", "full")
             b4 = get_cond("adaptive_energy_sa", "Simulated Annealing", "full")
 
-            # 1. Formulation comparisons (B0 vs B1, B0 vs B2)
             for target_df, label in [(b1, "B0 vs B1 (ConvGreedy vs StaticGreedy)"), (b2, "B0 vs B2 (ConvGreedy vs StaticSA)")]:
                 merged = pd.merge(b0, target_df, on=pair_keys, suffixes=("_b0", "_target"))
                 if len(merged):
@@ -1032,7 +1029,6 @@ class ControlledBenchmarkRunner:
                         asdict(res) | {"scenario_id": scenario, "solver_id": "Formulation", "hypothesis_family": "Family 1: FORMULATION"}
                     )
 
-            # 2. Adaptation comparisons (B1 vs B3, B2 vs B4)
             for static_df, adapt_df, label in [(b1, b3, "B1 vs B3 (Greedy Static vs Adaptive)"), (b2, b4, "B2 vs B4 (SA Static vs Adaptive)")]:
                 merged = pd.merge(adapt_df, static_df, on=pair_keys, suffixes=("_adapt", "_static"))
                 if len(merged):
@@ -1044,7 +1040,6 @@ class ControlledBenchmarkRunner:
                         asdict(res) | {"scenario_id": scenario, "solver_id": "Adaptation", "hypothesis_family": "Family 2: ADAPTATION"}
                     )
 
-            # 3. Solver comparisons (B1 vs B2, B3 vs B4)
             for greedy_df, sa_df, label in [(b1, b2, "B1 vs B2 (Static Greedy vs SA)"), (b3, b4, "B3 vs B4 (Adaptive Greedy vs SA)")]:
                 merged = pd.merge(greedy_df, sa_df, on=pair_keys, suffixes=("_greedy", "_sa"))
                 if len(merged):

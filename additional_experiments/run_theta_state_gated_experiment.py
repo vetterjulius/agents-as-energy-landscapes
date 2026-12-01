@@ -141,7 +141,6 @@ def run_simulation(
             
         cbar_theta_dist = float(np.linalg.norm(cbar - theta_before))
         
-        # Determine state & eta for variant
         if variant == "Static":
             curr_state = "STABLE"
             eta = 0.0
@@ -235,7 +234,6 @@ def run_simulation(
         else:
             raise ValueError(f"Unknown variant {variant}")
             
-        # Update Theta
         theta_next = normalize_theta((1.0 - eta) * theta_before + eta * C)
         theta = theta_next
         
@@ -309,7 +307,6 @@ def main() -> int:
                     ctd = res["cbar_theta_dist"]
                     st = res["state"]
                     
-                    # Record episode diagnostics
                     for ep in range(EPISODES):
                         theta_step = float(np.linalg.norm(ta[ep] - tb[ep]))
                         dist_gt = float(np.linalg.norm(tb[ep] - GTs[ep]))
@@ -439,7 +436,6 @@ def main() -> int:
     df_noise = df_summary[df_summary["scenario"] == "A->B"].copy()
     df_noise.to_csv(output_dir / "noise_metrics.csv", index=False)
     
-    # Manifest JSON
     manifest = {
         "timestamp": str(datetime.datetime.now()),
         "experiment": "State-Gated Persistent Dynamic Proof of Mechanism",

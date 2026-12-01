@@ -253,7 +253,6 @@ def run_simulation(
             else:
                 eta = 0.0
                 
-        # Update Theta
         theta_next = normalize_theta((1.0 - eta) * theta_before + eta * C)
         theta = theta_next
         
@@ -469,7 +468,6 @@ def main() -> int:
     df_per_seed.to_csv(output_dir / "per_seed_metrics.csv", index=False)
     df_post_conv.to_csv(output_dir / "post_convergence_trajectory.csv", index=False)
     
-    # Summary Metrics
     summary_rows = []
     for (sc, noise, variant), group in df_per_seed.groupby(["scenario", "noise_prob", "variant"]):
         freeze_group = df_per_seed[(df_per_seed["scenario"] == sc) & (df_per_seed["noise_prob"] == noise) & (df_per_seed["variant"] == "State-Gated Freeze")]
@@ -511,11 +509,9 @@ def main() -> int:
     df_summary = pd.DataFrame(summary_rows)
     df_summary.to_csv(output_dir / "summary_metrics.csv", index=False)
     
-    # Noise metrics file
     df_noise = df_summary[df_summary["scenario"] == "A->A"].copy()
     df_noise.to_csv(output_dir / "noise_metrics.csv", index=False)
     
-    # Manifest JSON
     manifest = {
         "timestamp": str(datetime.datetime.now()),
         "experiment": "Evidence-Scaled Residual Adaptation Mechanism Test",

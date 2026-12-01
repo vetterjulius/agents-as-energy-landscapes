@@ -69,9 +69,7 @@ def make_landscape_state_after_n_adaptation_steps(n_steps: int, mode: str, seed:
     return state
 
 
-# ===========================================================================
 # 1. Future-Leakage Tests (P0-1)
-# ===========================================================================
 
 class TestFutureLeakage:
 
@@ -155,9 +153,7 @@ class TestFutureLeakage:
                 f"P0-1 FAIL: Static run kappa_norm={rec.kappa_norm} at ep {rec.episode}."
 
 
-# ===========================================================================
 # 2. Stationary Invariance Tests (P0-2)
-# ===========================================================================
 
 class TestStationaryInvariance:
 
@@ -196,9 +192,7 @@ class TestStationaryInvariance:
         assert not torch.equal(s_a, s_b), "P0-2: Different seeds same agent embeddings."
 
 
-# ===========================================================================
 # 3. Perturbation-Isolation Tests (P0-2)
-# ===========================================================================
 
 class TestPerturbationIsolation:
 
@@ -281,9 +275,7 @@ class TestPerturbationIsolation:
                     f"P0-2 [{scenario}]: ep {ep_idx} graph differs pre-perturbation."
 
 
-# ===========================================================================
 # 4-6. Solver-Independent Recovery Threshold (P0-3)
-# ===========================================================================
 
 class TestRecoveryMetric:
 
@@ -357,9 +349,7 @@ class TestRecoveryMetric:
             f"P0-3 FAIL: Multiple recovery thresholds for same (scenario, seed): {thresholds}"
 
 
-# ===========================================================================
 # 7. Static-vs-Adaptive State Isolation (P0-1 + P0-2)
-# ===========================================================================
 
 class TestStaticAdaptiveStateIsolation:
 
@@ -391,9 +381,7 @@ class TestStaticAdaptiveStateIsolation:
             "FAIL: Full adaptive mode never updated kappa."
 
 
-# ===========================================================================
 # 8. Reproducibility Test
-# ===========================================================================
 
 class TestReproducibility:
 
@@ -415,9 +403,7 @@ class TestReproducibility:
                 f"FAIL: Reproducibility broken at ep {ep}."
 
 
-# ===========================================================================
 # 9. ILP Fallback/Status Correctness Test (P0-4)
-# ===========================================================================
 
 class TestILPFallback:
 
@@ -456,9 +442,7 @@ class TestILPFallback:
                 "P0-4 FAIL: Rows with fallback_used=True marked as all_episodes_optimal."
 
 
-# ===========================================================================
 # 10. Paired Statistical Grouping Test (P1)
-# ===========================================================================
 
 class TestPairedStatisticalGrouping:
 
@@ -495,9 +479,7 @@ class TestPairedStatisticalGrouping:
             assert col in runs_df.columns, f"P1 FAIL: Missing column '{col}'."
 
 
-# ===========================================================================
 # 11. Recovery Reference Method Consistency Test (P0-3)
-# ===========================================================================
 
 class TestReferenceMethodConsistency:
 

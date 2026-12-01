@@ -142,12 +142,10 @@ class EnergyAwareSimulatedAnnealingSolver:
         while budgeted_landscape.remaining_budget() > 0:
             iterations += 1
 
-            # Propose moving one random task to a different agent
             task_idx = int(rng.integers(0, M))
             current_agent = int(torch.argmax(X_curr[:, task_idx]).item())
             candidates = [a for a in range(N) if a != current_agent]
             if not candidates:
-                # N=1 case: no alternative agent exists
                 termination_reason = "single_agent_no_moves"
                 break
 
@@ -203,7 +201,6 @@ class EnergyAwareSimulatedAnnealingSolver:
                     "best_energy_after": float(E_best),
                 })
 
-            # Cooling
             T = max(self.min_temperature, T * self.cooling_rate)
 
         if budgeted_landscape.remaining_budget() == 0 and termination_reason != "single_agent_no_moves":
@@ -292,7 +289,6 @@ class EnergyAwareGreedySolver:
             budget_exhausted_during_scan = False
             iteration_trace: List[Dict[str, Any]] = []
 
-            # Scan 1-move neighborhood
             for t in range(M):
                 curr_agent = int(torch.argmax(X_curr[:, t]).item())
                 for a in range(N):
@@ -439,13 +435,11 @@ class FixedLandscapeILPSolver:
                 time_limit_sec=self.time_limit_sec,
             )
 
-        # 1. Compute Linear Cost Matrix L (N, M)
         dist = torch.cdist(problem.s, problem.c) ** 2
         align_sc = problem.s @ problem.c.T
         align_mem = (problem.s * state.kappa).sum(dim=1, keepdim=True)
         assign_score = dist - problem.lambda_align * align_sc - problem.lambda_memory * align_mem
 
-        # Risk score
         s_exp = problem.s.unsqueeze(1).expand(-1, M, -1)
         c_exp = problem.c.unsqueeze(0).expand(N, -1, -1)
         k_exp = state.kappa.unsqueeze(1).expand(-1, M, -1)
@@ -456,13 +450,11 @@ class FixedLandscapeILPSolver:
 
         L = (assign_score + risk_score).detach().cpu().numpy() / (N * M)
 
-        # 2. Quadratic Interaction Matrix Q (M, M)
         Theta = state.Theta.detach().cpu().numpy()
         C_cost = problem.C.detach().cpu().numpy()
         Theta_upper = np.triu(Theta, k=1)
         Q = (-problem.interaction_weight * Theta_upper + problem.cost_weight * C_cost) / (N * M)
 
-        # 3. Formulate MILP variables
         pair_indices = [(t1, t2) for t1 in range(M) for t2 in range(t1 + 1, M)]
         num_pairs = len(pair_indices)
         num_x = N * M
@@ -479,7 +471,6 @@ class FixedLandscapeILPSolver:
                 y_var_idx = num_x + i * num_pairs + idx
                 c_obj[y_var_idx] = Q[t1, t2] + Q[t2, t1]
 
-        # 4. Constraints
         row_list = []
         b_l_list = []
         b_u_list = []
@@ -500,7 +491,6 @@ class FixedLandscapeILPSolver:
                 x2_idx = i * M + t2
                 y_idx = num_x + i * num_pairs + idx
 
-                # Y - X1 <= 0
                 r1 = np.zeros(total_vars)
                 r1[y_idx] = 1.0
                 r1[x1_idx] = -1.0
@@ -508,7 +498,6 @@ class FixedLandscapeILPSolver:
                 b_l_list.append(-np.inf)
                 b_u_list.append(0.0)
 
-                # Y - X2 <= 0
                 r2 = np.zeros(total_vars)
                 r2[y_idx] = 1.0
                 r2[x2_idx] = -1.0
@@ -516,7 +505,6 @@ class FixedLandscapeILPSolver:
                 b_l_list.append(-np.inf)
                 b_u_list.append(0.0)
 
-                # X1 + X2 - Y <= 1
                 r3 = np.zeros(total_vars)
                 r3[x1_idx] = 1.0
                 r3[x2_idx] = 1.0
@@ -566,11 +554,8 @@ class FixedLandscapeILPSolver:
                 time_limit_sec=self.time_limit_sec,
             )
         else:
-            # Solver timed out or failed to find an optimal solution within limit.
-            # Do NOT silently label a fallback as ILP!
+            # Keep fallback results explicit so they are never mistaken for ILP optima.
             status_str = "timeout" if runtime >= self.time_limit_sec * 0.95 else "failed"
-            # Return uniform round-robin fallback purely for data structure validity,
-            # but EXPLICITLY flag fallback_used=True and is_optimal=False!
             X_fallback = torch.zeros(N, M)
             for t in range(M):
                 X_fallback[t % N, t] = 1.0
@@ -641,12 +626,10 @@ class ConventionalGreedySolver:
         M = problem.M
         d = problem.d
 
-        # 1. Capability distance & alignment score U_cap
         dist = torch.cdist(problem.s, problem.c) ** 2
         align_sc = problem.s @ problem.c.T
         U_cap = dist - problem.lambda_align * align_sc
 
-        # 2. Risk score U_risk with zero kappa (no memory adaptation state)
         s_exp = problem.s.unsqueeze(1).expand(-1, M, -1)
         c_exp = problem.c.unsqueeze(0).expand(N, -1, -1)
         k_exp = torch.zeros(N, M, d, dtype=problem.s.dtype, device=problem.s.device)
@@ -656,10 +639,8 @@ class ConventionalGreedySolver:
         risk_p = torch.sigmoid(logits)
         U_risk = -problem.risk_weight * torch.log(risk_p + 1e-8)
 
-        # Total local score per (agent, task) pair
         U_conv = U_cap + U_risk
 
-        # Deterministic single-pass task assignment
         X = torch.zeros(N, M, dtype=torch.float32, device=problem.s.device)
         for t in range(M):
             best_agent = int(torch.argmin(U_conv[:, t]).item())

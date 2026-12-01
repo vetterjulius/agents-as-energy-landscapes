@@ -18,7 +18,6 @@ CONTROL_CSV = DEFAULT_CONTROL_CSV
 OUTPUT_DIR = DEFAULT_OUTPUT_DIR
 PLOTS_DIR = OUTPUT_DIR / "plots"
 
-# Parameters
 TAU_LOW = 0.70
 TAU_HIGH = 0.90
 ETA_MAX = 0.10
@@ -193,7 +192,6 @@ def main():
     df_window = pd.DataFrame(window_data)
     df_window.to_csv(OUTPUT_DIR / "episodes_27_35_details.csv", index=False)
 
-    # Generate Plots
     plt.style.use('seaborn-v0_8-whitegrid' if 'seaborn-v0_8-whitegrid' in plt.style.available else 'default')
 
     # Plot 1: Observation change
@@ -294,7 +292,6 @@ def main():
     plt.savefig(PLOTS_DIR / "plot_consistency_vs_eta_gate.png")
     plt.close()
 
-    # Generate Manifest JSON
     manifest = {
         "experiment": "theta-persistence-mechanism-20260917",
         "input_source": str(INPUT_NPZ),

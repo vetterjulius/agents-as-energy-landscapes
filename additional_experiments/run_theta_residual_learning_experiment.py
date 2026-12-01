@@ -223,7 +223,6 @@ def run_simulation(
             else:
                 eta = 0.0
                 
-        # Update Theta
         theta_next = normalize_theta((1.0 - eta) * theta_before + eta * C)
         theta = theta_next
         
@@ -308,7 +307,6 @@ def main() -> int:
                 st = res["state"]
                 first_conv = res["first_converged_ep"]
                 
-                # Diagnostics per episode
                 for ep in range(EPISODES):
                     theta_step = float(np.linalg.norm(ta[ep] - tb[ep]))
                     dist_gt = float(np.linalg.norm(tb[ep] - GTs[ep]))
@@ -418,7 +416,6 @@ def main() -> int:
     df_per_seed.to_csv(output_dir / "per_seed_metrics.csv", index=False)
     df_post_conv.to_csv(output_dir / "post_convergence_trajectory.csv", index=False)
     
-    # Summary Metrics
     summary_rows = []
     for (sc, noise, variant), group in df_per_seed.groupby(["scenario", "noise_prob", "variant"]):
         # Freeze reference for relative drift increase

@@ -191,7 +191,6 @@ def calculate_per_seed_metrics(
     b80_hits = [t for t in range(CHANGE_EPISODE, EPISODES) if sim_b[t] >= 0.8]
     episodes_to_b80 = (b80_hits[0] - CHANGE_EPISODE) if b80_hits else (EPISODES - CHANGE_EPISODE)
 
-    # Gate behavior
     if variant_name == "Persistent Dynamic":
         active_mask = eta > 0.0
     elif variant_name in ("Static", "Dynamic"):
@@ -490,7 +489,6 @@ def main() -> int:
     fig.savefig(plots_dir / "plot_5_noise_sensitivity.png", dpi=300)
     plt.close(fig)
 
-    # Manifest JSON
     manifest = {
         "experiment": "theta-change-gated-20260917",
         "seeds": SEEDS,

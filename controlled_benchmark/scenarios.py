@@ -132,7 +132,6 @@ def generate_base_problem(
 
     interaction_graph = torch.zeros(M, M)
     if scenario_id == "Dependency Change":
-        # Pattern 1: Adjacent pairs have synergy
         for i in range(0, M, 2):
             if i + 1 < M:
                 interaction_graph[i, i + 1] = 1.0

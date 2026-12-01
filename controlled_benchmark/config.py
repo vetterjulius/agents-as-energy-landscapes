@@ -32,24 +32,20 @@ class BenchmarkConfig:
     # Seeds: research mode defaults to 20 seeds (42..61), configurable to 30
     seeds: List[int] = field(default_factory=lambda: [42, 43])
 
-    # Problem Dimensions
     num_agents: int = 3
     num_tasks: int = 6
     dim: int = 4
 
-    # Horizon and Perturbation
     num_episodes: int = 10
     perturb_episode: int = 5
     pre_window: int = 3
     post_window: int = 3
     post_ppee_window: int = 10
 
-    # Budgets
     max_energy_evaluations: int = 150  # Hard common budget for stochastic/search solvers
     ilp_time_limit_sec: float = 5.0    # Exact reference wall-clock limit
     run_ilp_dynamic: bool = False       # ILP is used only for the shared reference by default
 
-    # Experimental Factors
     scenarios: List[str] = field(
         default_factory=lambda: [
             "Stationary",
@@ -97,7 +93,6 @@ class BenchmarkConfig:
     cost_weight: float = 1.0
     risk_weight: float = 1.0
 
-    # Output directory
     output_dir: str = "results/controlled_benchmark_unit_theta"
 
     # Optional comprehensive per-episode mechanism logging (does not affect execution)

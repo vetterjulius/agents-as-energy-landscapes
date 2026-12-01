@@ -100,14 +100,12 @@ class EpisodeAdaptationManager:
         update_kappa = self.mode in ("kappa-only", "full")
         update_theta = self.mode in ("theta-only", "full")
 
-        # 1. Memory (kappa) adaptation update
         risk_probabilities = torch.zeros(N, M, dtype=current_state.kappa.dtype)
         kappa_target = torch.zeros_like(current_state.kappa)
         if update_kappa:
             new_kappa = current_state.kappa.clone()
             risk_pred = RiskPredictor(d, W_risk=problem.W_risk)
 
-            # Predict risk probabilities p: shape (N, M)
             s_exp = problem.s.unsqueeze(1).expand(-1, M, -1)
             c_exp = problem.c.unsqueeze(0).expand(N, -1, -1)
             k_exp = current_state.kappa.unsqueeze(1).expand(-1, M, -1)
@@ -140,26 +138,17 @@ class EpisodeAdaptationManager:
                 logits = torch.matmul(x_feat, problem.W_risk).squeeze(-1) / math.sqrt(max(d, 1))
                 risk_probabilities = torch.sigmoid(logits)
 
-        # 2. Structural Dependency (Theta) adaptation update
-        #
-        # Observation semantics: unnormalized, symmetric off-diagonal co-assignment indicators.
-        #
-        #   C = offdiag((X_t.T @ X_t + (X_t.T @ X_t).T) / 2)
-        #   Theta_new = (1 - eta_theta) * Theta_old + eta_theta * C
-        #   Theta_new = offdiag((Theta_new + Theta_new.T) / 2)
-        #
-        # Theta is updated exclusively from the observed assignment X_t.
-        # No running_co baseline. No additive residual/integrator semantics.
+        # Theta uses only unnormalized, symmetric off-diagonal co-assignment observations:
+        # C = offdiag((X_t.T @ X_t + (X_t.T @ X_t).T) / 2)
+        # Theta_new = offdiag((1 - eta_theta) * Theta_old + eta_theta * C)
+        # No ground truth, running baseline, or residual is used.
         theta_observation = compute_cooccurrence_observation(X)
         if update_theta:
             if X.numel() > 0 and (X.abs().sum().item() >= self.epsilon):
-                # EMA update toward C_t
                 Theta_new = (1.0 - self.eta_theta) * current_state.Theta + self.eta_theta * theta_observation
 
-                # Re-symmetrize and zero diagonal
                 new_Theta = self._offdiag((Theta_new + Theta_new.T) / 2.0)
             else:
-                # No assignments observed: Theta unchanged
                 new_Theta = current_state.Theta.clone()
         else:
             # Static and kappa-only modes: Theta strictly retains Theta_0 across the entire trajectory

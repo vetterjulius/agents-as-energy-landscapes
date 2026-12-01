@@ -79,7 +79,6 @@ def paired_permutation_test(
         return 1.0
 
     if n <= 16:
-        # Exact permutation test: 2^n sign flips
         all_means = []
         for signs in itertools.product([-1.0, 1.0], repeat=n):
             s = np.array(signs, dtype=np.float64)
@@ -88,7 +87,6 @@ def paired_permutation_test(
         p_val = float(np.mean(all_means >= obs_t - 1e-12))
         return max(1.0 / len(all_means), min(1.0, p_val))
     else:
-        # Monte Carlo sampling
         rng = np.random.default_rng(seed)
         signs = rng.choice([-1.0, 1.0], size=(num_permutations, n))
         perm_means = np.abs(np.mean(diff * signs, axis=1))
@@ -140,7 +138,6 @@ def holm_bonferroni_correction(p_values: List[float]) -> List[float]:
 
     adjusted = np.clip(adjusted, 0.0, 1.0)
 
-    # Revert to original order
     result = np.zeros(m)
     result[sorted_indices] = adjusted
     return result.tolist()

@@ -22,9 +22,7 @@ from controlled_benchmark.adaptation import EpisodeAdaptationManager
 from landscape import LandscapeState, ProblemContext
 
 
-# ---------------------------------------------------------------------------
 # Shared helpers
-# ---------------------------------------------------------------------------
 
 def _make_problem(N: int, M: int, d: int = 2) -> ProblemContext:
     """Minimal, neutral ProblemContext - all problem tensors are zeros."""
@@ -77,9 +75,7 @@ def _run_ema(
     return state
 
 
-# ---------------------------------------------------------------------------
 # Test group 1 - Stationary: convergence toward C, no unbounded drift
-# ---------------------------------------------------------------------------
 
 class TestStationaryConvergence:
     """Θ converges to C under a constant assignment sequence."""
@@ -166,9 +162,7 @@ class TestStationaryConvergence:
             ), f"Non-zero diagonal at step {step + 1}: {state.Theta.diagonal()}"
 
 
-# ---------------------------------------------------------------------------
 # Test group 2 - Dependency change: Θ tracks the new observed structure
-# ---------------------------------------------------------------------------
 
 class TestDependencyChange:
     """
@@ -289,9 +283,7 @@ class TestDependencyChange:
         ), f"Non-zero diagonal after dependency change: {state.Theta.diagonal()}"
 
 
-# ---------------------------------------------------------------------------
 # Test group 3 - Context-independence: Θ cares only about X, not context
-# ---------------------------------------------------------------------------
 
 class TestContextIndependence:
     """
@@ -428,9 +420,7 @@ class TestContextIndependence:
         )
 
 
-# ---------------------------------------------------------------------------
 # Test group 4 - Ground-truth isolation: GT never enters the Θ path
-# ---------------------------------------------------------------------------
 
 class TestGroundTruthIsolation:
     """
