@@ -225,6 +225,7 @@ __marimo__/
 .storage/
 
 results/
+!.used_data/results/
 
 **/**output/
 

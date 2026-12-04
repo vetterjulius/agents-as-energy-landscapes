@@ -1,0 +1,481 @@
+comparison,scenario,seed,diff
+B0-B1,Stationary,42,0.00187349319458
+B0-B1,Stationary,43,0.0
+B0-B1,Stationary,44,0.0
+B0-B1,Stationary,45,0.0135623216629028
+B0-B1,Stationary,46,0.0232945680618286
+B0-B1,Stationary,47,0.0
+B0-B1,Stationary,48,0.0
+B0-B1,Stationary,49,0.0
+B0-B1,Stationary,50,0.0049536228179931
+B0-B1,Stationary,51,0.0
+B0-B1,Stationary,52,0.0065627098083496
+B0-B1,Stationary,53,0.0
+B0-B1,Stationary,54,0.0
+B0-B1,Stationary,55,0.0
+B0-B1,Stationary,56,0.0
+B0-B1,Stationary,57,0.0123951435089111
+B0-B1,Stationary,58,0.0
+B0-B1,Stationary,59,0.0
+B0-B1,Stationary,60,0.0
+B0-B1,Stationary,61,0.0
+B0-B1,Capability Drift,42,0.00187349319458
+B0-B1,Capability Drift,43,0.0
+B0-B1,Capability Drift,44,0.0
+B0-B1,Capability Drift,45,0.0135622024536132
+B0-B1,Capability Drift,46,0.0232945680618286
+B0-B1,Capability Drift,47,0.0
+B0-B1,Capability Drift,48,0.0
+B0-B1,Capability Drift,49,0.0
+B0-B1,Capability Drift,50,0.0049536228179931
+B0-B1,Capability Drift,51,0.0
+B0-B1,Capability Drift,52,0.0065627098083496
+B0-B1,Capability Drift,53,0.0
+B0-B1,Capability Drift,54,0.0
+B0-B1,Capability Drift,55,0.0
+B0-B1,Capability Drift,56,0.0
+B0-B1,Capability Drift,57,0.0123951435089111
+B0-B1,Capability Drift,58,0.0
+B0-B1,Capability Drift,59,0.0
+B0-B1,Capability Drift,60,0.0
+B0-B1,Capability Drift,61,0.0
+B0-B1,Task Shift,42,0.0
+B0-B1,Task Shift,43,0.0
+B0-B1,Task Shift,44,0.0
+B0-B1,Task Shift,45,0.0286409854888916
+B0-B1,Task Shift,46,0.0085954666137695
+B0-B1,Task Shift,47,0.0
+B0-B1,Task Shift,48,0.0
+B0-B1,Task Shift,49,0.0261752605438232
+B0-B1,Task Shift,50,0.0273737907409667
+B0-B1,Task Shift,51,0.0
+B0-B1,Task Shift,52,0.0177946090698242
+B0-B1,Task Shift,53,0.0
+B0-B1,Task Shift,54,0.0
+B0-B1,Task Shift,55,0.0
+B0-B1,Task Shift,56,0.0
+B0-B1,Task Shift,57,0.0141887664794921
+B0-B1,Task Shift,58,0.0
+B0-B1,Task Shift,59,0.0
+B0-B1,Task Shift,60,0.0
+B0-B1,Task Shift,61,0.0
+B0-B1,Dependency Change,42,0.0009961128234863975
+B0-B1,Dependency Change,43,0.0
+B0-B1,Dependency Change,44,-0.0152217149734497
+B0-B1,Dependency Change,45,0.0755763053894043
+B0-B1,Dependency Change,46,0.028074622154235902
+B0-B1,Dependency Change,47,0.0
+B0-B1,Dependency Change,48,-0.0567108392715454
+B0-B1,Dependency Change,49,0.0124720335006713
+B0-B1,Dependency Change,50,0.0
+B0-B1,Dependency Change,51,0.0
+B0-B1,Dependency Change,52,0.0
+B0-B1,Dependency Change,53,0.0
+B0-B1,Dependency Change,54,0.0
+B0-B1,Dependency Change,55,0.0
+B0-B1,Dependency Change,56,0.0
+B0-B1,Dependency Change,57,0.0
+B0-B1,Dependency Change,58,0.0
+B0-B1,Dependency Change,59,-0.0009551048278808975
+B0-B1,Dependency Change,60,-0.0266525745391846
+B0-B1,Dependency Change,61,0.0
+B0-B2,Stationary,42,0.00187349319458
+B0-B2,Stationary,43,0.0
+B0-B2,Stationary,44,0.0
+B0-B2,Stationary,45,0.0135623216629028
+B0-B2,Stationary,46,0.0232945680618286
+B0-B2,Stationary,47,0.0
+B0-B2,Stationary,48,0.0
+B0-B2,Stationary,49,0.0
+B0-B2,Stationary,50,0.0049536228179931
+B0-B2,Stationary,51,0.0
+B0-B2,Stationary,52,0.0059064388275147
+B0-B2,Stationary,53,0.0
+B0-B2,Stationary,54,0.0
+B0-B2,Stationary,55,0.0
+B0-B2,Stationary,56,0.0
+B0-B2,Stationary,57,0.0123951435089111
+B0-B2,Stationary,58,0.0
+B0-B2,Stationary,59,0.0
+B0-B2,Stationary,60,0.0
+B0-B2,Stationary,61,0.0
+B0-B2,Capability Drift,42,0.001686143875122
+B0-B2,Capability Drift,43,0.0
+B0-B2,Capability Drift,44,0.0
+B0-B2,Capability Drift,45,0.0135622024536132
+B0-B2,Capability Drift,46,0.0232945680618286
+B0-B2,Capability Drift,47,0.0
+B0-B2,Capability Drift,48,0.0
+B0-B2,Capability Drift,49,0.0
+B0-B2,Capability Drift,50,0.004925179481506284
+B0-B2,Capability Drift,51,0.0
+B0-B2,Capability Drift,52,0.0065627098083496
+B0-B2,Capability Drift,53,0.0
+B0-B2,Capability Drift,54,0.0
+B0-B2,Capability Drift,55,0.0
+B0-B2,Capability Drift,56,0.0
+B0-B2,Capability Drift,57,0.0123951435089111
+B0-B2,Capability Drift,58,0.0
+B0-B2,Capability Drift,59,0.0
+B0-B2,Capability Drift,60,-0.0004239201545715
+B0-B2,Capability Drift,61,0.0
+B0-B2,Task Shift,42,0.0
+B0-B2,Task Shift,43,0.0
+B0-B2,Task Shift,44,0.0
+B0-B2,Task Shift,45,0.0286409854888916
+B0-B2,Task Shift,46,0.0085954666137695
+B0-B2,Task Shift,47,0.0
+B0-B2,Task Shift,48,0.0
+B0-B2,Task Shift,49,0.0261752605438232
+B0-B2,Task Shift,50,0.0273737907409667
+B0-B2,Task Shift,51,0.0
+B0-B2,Task Shift,52,0.0177946090698242
+B0-B2,Task Shift,53,0.0
+B0-B2,Task Shift,54,0.0
+B0-B2,Task Shift,55,0.0
+B0-B2,Task Shift,56,0.0
+B0-B2,Task Shift,57,0.0141887664794921
+B0-B2,Task Shift,58,0.0
+B0-B2,Task Shift,59,0.0
+B0-B2,Task Shift,60,0.0
+B0-B2,Task Shift,61,0.0
+B0-B2,Dependency Change,42,-0.014082241058349602
+B0-B2,Dependency Change,43,0.0
+B0-B2,Dependency Change,44,-0.0152217149734497
+B0-B2,Dependency Change,45,0.0724847078323365
+B0-B2,Dependency Change,46,0.028074622154235902
+B0-B2,Dependency Change,47,0.0
+B0-B2,Dependency Change,48,-0.0567108392715454
+B0-B2,Dependency Change,49,0.0124720335006713
+B0-B2,Dependency Change,50,0.0
+B0-B2,Dependency Change,51,0.0
+B0-B2,Dependency Change,52,0.0
+B0-B2,Dependency Change,53,-0.0045745134353637
+B0-B2,Dependency Change,54,0.0
+B0-B2,Dependency Change,55,0.0
+B0-B2,Dependency Change,56,0.0
+B0-B2,Dependency Change,57,0.0
+B0-B2,Dependency Change,58,0.0
+B0-B2,Dependency Change,59,-0.0009551048278808975
+B0-B2,Dependency Change,60,-0.0266525745391846
+B0-B2,Dependency Change,61,0.0
+B1-B3,Stationary,42,0.0
+B1-B3,Stationary,43,0.0
+B1-B3,Stationary,44,0.0
+B1-B3,Stationary,45,0.0
+B1-B3,Stationary,46,0.0
+B1-B3,Stationary,47,-0.0026589632034301
+B1-B3,Stationary,48,0.0
+B1-B3,Stationary,49,0.0
+B1-B3,Stationary,50,-0.0430188179016113
+B1-B3,Stationary,51,0.0
+B1-B3,Stationary,52,0.0
+B1-B3,Stationary,53,0.0
+B1-B3,Stationary,54,0.0
+B1-B3,Stationary,55,0.0
+B1-B3,Stationary,56,0.0
+B1-B3,Stationary,57,0.0
+B1-B3,Stationary,58,0.0
+B1-B3,Stationary,59,0.0
+B1-B3,Stationary,60,0.0
+B1-B3,Stationary,61,0.0
+B1-B3,Capability Drift,42,0.0
+B1-B3,Capability Drift,43,0.0
+B1-B3,Capability Drift,44,0.0
+B1-B3,Capability Drift,45,0.0
+B1-B3,Capability Drift,46,0.0
+B1-B3,Capability Drift,47,-0.0026589632034301
+B1-B3,Capability Drift,48,0.0
+B1-B3,Capability Drift,49,0.0
+B1-B3,Capability Drift,50,-0.0430188179016113
+B1-B3,Capability Drift,51,0.0
+B1-B3,Capability Drift,52,0.0
+B1-B3,Capability Drift,53,0.0
+B1-B3,Capability Drift,54,0.0
+B1-B3,Capability Drift,55,0.0
+B1-B3,Capability Drift,56,0.0
+B1-B3,Capability Drift,57,0.0
+B1-B3,Capability Drift,58,0.0
+B1-B3,Capability Drift,59,0.0
+B1-B3,Capability Drift,60,0.0
+B1-B3,Capability Drift,61,0.0
+B1-B3,Task Shift,42,0.0
+B1-B3,Task Shift,43,0.0
+B1-B3,Task Shift,44,0.0
+B1-B3,Task Shift,45,-0.0286409854888916
+B1-B3,Task Shift,46,-0.1019864082336425
+B1-B3,Task Shift,47,-0.0022978782653808
+B1-B3,Task Shift,48,0.0
+B1-B3,Task Shift,49,0.0
+B1-B3,Task Shift,50,-0.0222172737121582
+B1-B3,Task Shift,51,0.0
+B1-B3,Task Shift,52,0.0
+B1-B3,Task Shift,53,-0.0076112747192382
+B1-B3,Task Shift,54,-0.0404045581817626
+B1-B3,Task Shift,55,0.0
+B1-B3,Task Shift,56,0.0
+B1-B3,Task Shift,57,-0.0222725868225097
+B1-B3,Task Shift,58,0.0
+B1-B3,Task Shift,59,-0.0267615318298339
+B1-B3,Task Shift,60,-0.0082538127899169
+B1-B3,Task Shift,61,-0.0293822288513183
+B1-B3,Dependency Change,42,0.0258084535598754
+B1-B3,Dependency Change,43,0.0
+B1-B3,Dependency Change,44,0.0
+B1-B3,Dependency Change,45,0.0
+B1-B3,Dependency Change,46,-0.009336352348327701
+B1-B3,Dependency Change,47,-0.0026589632034302
+B1-B3,Dependency Change,48,0.0
+B1-B3,Dependency Change,49,0.0
+B1-B3,Dependency Change,50,0.0
+B1-B3,Dependency Change,51,0.0
+B1-B3,Dependency Change,52,0.0
+B1-B3,Dependency Change,53,0.0
+B1-B3,Dependency Change,54,0.0
+B1-B3,Dependency Change,55,0.0
+B1-B3,Dependency Change,56,0.0
+B1-B3,Dependency Change,57,0.0
+B1-B3,Dependency Change,58,0.0
+B1-B3,Dependency Change,59,0.0
+B1-B3,Dependency Change,60,0.0266525745391846
+B1-B3,Dependency Change,61,0.0
+B2-B4,Stationary,42,0.0
+B2-B4,Stationary,43,0.0
+B2-B4,Stationary,44,0.0
+B2-B4,Stationary,45,0.0
+B2-B4,Stationary,46,0.0
+B2-B4,Stationary,47,-0.0026589632034301
+B2-B4,Stationary,48,0.0
+B2-B4,Stationary,49,0.0
+B2-B4,Stationary,50,0.0
+B2-B4,Stationary,51,0.0
+B2-B4,Stationary,52,0.0006562709808349
+B2-B4,Stationary,53,-0.0016595244407653
+B2-B4,Stationary,54,0.0
+B2-B4,Stationary,55,0.0
+B2-B4,Stationary,56,0.0
+B2-B4,Stationary,57,0.0
+B2-B4,Stationary,58,0.0
+B2-B4,Stationary,59,0.0
+B2-B4,Stationary,60,0.0
+B2-B4,Stationary,61,0.0
+B2-B4,Capability Drift,42,0.000187349319458
+B2-B4,Capability Drift,43,0.0
+B2-B4,Capability Drift,44,0.0
+B2-B4,Capability Drift,45,0.0
+B2-B4,Capability Drift,46,0.0
+B2-B4,Capability Drift,47,-0.0026589632034301
+B2-B4,Capability Drift,48,0.0
+B2-B4,Capability Drift,49,0.0
+B2-B4,Capability Drift,50,2.844333648681641e-05
+B2-B4,Capability Drift,51,0.0
+B2-B4,Capability Drift,52,0.0
+B2-B4,Capability Drift,53,0.0
+B2-B4,Capability Drift,54,0.0
+B2-B4,Capability Drift,55,0.0
+B2-B4,Capability Drift,56,0.0
+B2-B4,Capability Drift,57,0.0
+B2-B4,Capability Drift,58,0.0
+B2-B4,Capability Drift,59,0.0
+B2-B4,Capability Drift,60,0.0004239201545715
+B2-B4,Capability Drift,61,0.0
+B2-B4,Task Shift,42,0.0
+B2-B4,Task Shift,43,0.0
+B2-B4,Task Shift,44,0.0
+B2-B4,Task Shift,45,-0.0286409854888916
+B2-B4,Task Shift,46,-0.1019864082336425
+B2-B4,Task Shift,47,-0.0022978782653808
+B2-B4,Task Shift,48,0.0
+B2-B4,Task Shift,49,0.0
+B2-B4,Task Shift,50,-0.0222172737121582
+B2-B4,Task Shift,51,0.0
+B2-B4,Task Shift,52,0.0
+B2-B4,Task Shift,53,-0.0076112747192382
+B2-B4,Task Shift,54,-0.0404045581817626
+B2-B4,Task Shift,55,0.0
+B2-B4,Task Shift,56,0.0
+B2-B4,Task Shift,57,-0.1970643997192382
+B2-B4,Task Shift,58,0.0
+B2-B4,Task Shift,59,-0.0267615318298339
+B2-B4,Task Shift,60,-0.0082538127899169
+B2-B4,Task Shift,61,-0.0293822288513183
+B2-B4,Dependency Change,42,0.0281050682067871
+B2-B4,Dependency Change,43,0.0
+B2-B4,Dependency Change,44,0.0
+B2-B4,Dependency Change,45,0.0030915975570678
+B2-B4,Dependency Change,46,-0.009336352348327701
+B2-B4,Dependency Change,47,-0.0026589632034302
+B2-B4,Dependency Change,48,0.0
+B2-B4,Dependency Change,49,0.0
+B2-B4,Dependency Change,50,0.0
+B2-B4,Dependency Change,51,0.0
+B2-B4,Dependency Change,52,0.0
+B2-B4,Dependency Change,53,0.0045745134353637
+B2-B4,Dependency Change,54,0.0
+B2-B4,Dependency Change,55,0.0
+B2-B4,Dependency Change,56,0.0
+B2-B4,Dependency Change,57,0.0
+B2-B4,Dependency Change,58,0.0
+B2-B4,Dependency Change,59,0.0
+B2-B4,Dependency Change,60,0.0266525745391846
+B2-B4,Dependency Change,61,0.0
+B1-B2,Stationary,42,0.0
+B1-B2,Stationary,43,0.0
+B1-B2,Stationary,44,0.0
+B1-B2,Stationary,45,0.0
+B1-B2,Stationary,46,0.0
+B1-B2,Stationary,47,0.0
+B1-B2,Stationary,48,0.0
+B1-B2,Stationary,49,0.0
+B1-B2,Stationary,50,0.0
+B1-B2,Stationary,51,0.0
+B1-B2,Stationary,52,-0.0006562709808349
+B1-B2,Stationary,53,0.0
+B1-B2,Stationary,54,0.0
+B1-B2,Stationary,55,0.0
+B1-B2,Stationary,56,0.0
+B1-B2,Stationary,57,0.0
+B1-B2,Stationary,58,0.0
+B1-B2,Stationary,59,0.0
+B1-B2,Stationary,60,0.0
+B1-B2,Stationary,61,0.0
+B1-B2,Capability Drift,42,-0.000187349319458
+B1-B2,Capability Drift,43,0.0
+B1-B2,Capability Drift,44,0.0
+B1-B2,Capability Drift,45,0.0
+B1-B2,Capability Drift,46,0.0
+B1-B2,Capability Drift,47,0.0
+B1-B2,Capability Drift,48,0.0
+B1-B2,Capability Drift,49,0.0
+B1-B2,Capability Drift,50,-2.844333648681641e-05
+B1-B2,Capability Drift,51,0.0
+B1-B2,Capability Drift,52,0.0
+B1-B2,Capability Drift,53,0.0
+B1-B2,Capability Drift,54,0.0
+B1-B2,Capability Drift,55,0.0
+B1-B2,Capability Drift,56,0.0
+B1-B2,Capability Drift,57,0.0
+B1-B2,Capability Drift,58,0.0
+B1-B2,Capability Drift,59,0.0
+B1-B2,Capability Drift,60,-0.0004239201545715
+B1-B2,Capability Drift,61,0.0
+B1-B2,Task Shift,42,0.0
+B1-B2,Task Shift,43,0.0
+B1-B2,Task Shift,44,0.0
+B1-B2,Task Shift,45,0.0
+B1-B2,Task Shift,46,0.0
+B1-B2,Task Shift,47,0.0
+B1-B2,Task Shift,48,0.0
+B1-B2,Task Shift,49,0.0
+B1-B2,Task Shift,50,0.0
+B1-B2,Task Shift,51,0.0
+B1-B2,Task Shift,52,0.0
+B1-B2,Task Shift,53,0.0
+B1-B2,Task Shift,54,0.0
+B1-B2,Task Shift,55,0.0
+B1-B2,Task Shift,56,0.0
+B1-B2,Task Shift,57,0.0
+B1-B2,Task Shift,58,0.0
+B1-B2,Task Shift,59,0.0
+B1-B2,Task Shift,60,0.0
+B1-B2,Task Shift,61,0.0
+B1-B2,Dependency Change,42,-0.015078353881836
+B1-B2,Dependency Change,43,0.0
+B1-B2,Dependency Change,44,0.0
+B1-B2,Dependency Change,45,-0.0030915975570678
+B1-B2,Dependency Change,46,0.0
+B1-B2,Dependency Change,47,0.0
+B1-B2,Dependency Change,48,0.0
+B1-B2,Dependency Change,49,0.0
+B1-B2,Dependency Change,50,0.0
+B1-B2,Dependency Change,51,0.0
+B1-B2,Dependency Change,52,0.0
+B1-B2,Dependency Change,53,-0.0045745134353637
+B1-B2,Dependency Change,54,0.0
+B1-B2,Dependency Change,55,0.0
+B1-B2,Dependency Change,56,0.0
+B1-B2,Dependency Change,57,0.0
+B1-B2,Dependency Change,58,0.0
+B1-B2,Dependency Change,59,0.0
+B1-B2,Dependency Change,60,0.0
+B1-B2,Dependency Change,61,0.0
+B3-B4,Stationary,42,0.0
+B3-B4,Stationary,43,0.0
+B3-B4,Stationary,44,0.0
+B3-B4,Stationary,45,0.0
+B3-B4,Stationary,46,0.0
+B3-B4,Stationary,47,0.0
+B3-B4,Stationary,48,0.0
+B3-B4,Stationary,49,0.0
+B3-B4,Stationary,50,0.0430188179016113
+B3-B4,Stationary,51,0.0
+B3-B4,Stationary,52,0.0
+B3-B4,Stationary,53,-0.0016595244407653
+B3-B4,Stationary,54,0.0
+B3-B4,Stationary,55,0.0
+B3-B4,Stationary,56,0.0
+B3-B4,Stationary,57,0.0
+B3-B4,Stationary,58,0.0
+B3-B4,Stationary,59,0.0
+B3-B4,Stationary,60,0.0
+B3-B4,Stationary,61,0.0
+B3-B4,Capability Drift,42,0.0
+B3-B4,Capability Drift,43,0.0
+B3-B4,Capability Drift,44,0.0
+B3-B4,Capability Drift,45,0.0
+B3-B4,Capability Drift,46,0.0
+B3-B4,Capability Drift,47,0.0
+B3-B4,Capability Drift,48,0.0
+B3-B4,Capability Drift,49,0.0
+B3-B4,Capability Drift,50,0.0430188179016113
+B3-B4,Capability Drift,51,0.0
+B3-B4,Capability Drift,52,0.0
+B3-B4,Capability Drift,53,0.0
+B3-B4,Capability Drift,54,0.0
+B3-B4,Capability Drift,55,0.0
+B3-B4,Capability Drift,56,0.0
+B3-B4,Capability Drift,57,0.0
+B3-B4,Capability Drift,58,0.0
+B3-B4,Capability Drift,59,0.0
+B3-B4,Capability Drift,60,0.0
+B3-B4,Capability Drift,61,0.0
+B3-B4,Task Shift,42,0.0
+B3-B4,Task Shift,43,0.0
+B3-B4,Task Shift,44,0.0
+B3-B4,Task Shift,45,0.0
+B3-B4,Task Shift,46,0.0
+B3-B4,Task Shift,47,0.0
+B3-B4,Task Shift,48,0.0
+B3-B4,Task Shift,49,0.0
+B3-B4,Task Shift,50,0.0
+B3-B4,Task Shift,51,0.0
+B3-B4,Task Shift,52,0.0
+B3-B4,Task Shift,53,0.0
+B3-B4,Task Shift,54,0.0
+B3-B4,Task Shift,55,0.0
+B3-B4,Task Shift,56,0.0
+B3-B4,Task Shift,57,-0.1747918128967285
+B3-B4,Task Shift,58,0.0
+B3-B4,Task Shift,59,0.0
+B3-B4,Task Shift,60,0.0
+B3-B4,Task Shift,61,0.0
+B3-B4,Dependency Change,42,-0.0127817392349243
+B3-B4,Dependency Change,43,0.0
+B3-B4,Dependency Change,44,0.0
+B3-B4,Dependency Change,45,0.0
+B3-B4,Dependency Change,46,0.0
+B3-B4,Dependency Change,47,0.0
+B3-B4,Dependency Change,48,0.0
+B3-B4,Dependency Change,49,0.0
+B3-B4,Dependency Change,50,0.0
+B3-B4,Dependency Change,51,0.0
+B3-B4,Dependency Change,52,0.0
+B3-B4,Dependency Change,53,0.0
+B3-B4,Dependency Change,54,0.0
+B3-B4,Dependency Change,55,0.0
+B3-B4,Dependency Change,56,0.0
+B3-B4,Dependency Change,57,0.0
+B3-B4,Dependency Change,58,0.0
+B3-B4,Dependency Change,59,0.0
+B3-B4,Dependency Change,60,0.0
+B3-B4,Dependency Change,61,0.0

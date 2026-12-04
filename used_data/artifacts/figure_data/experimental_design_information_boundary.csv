@@ -1,0 +1,6 @@
+element,value
+perturbation_episode,25
+conditions,conventional_greedy; static_energy_greedy; static_energy_sa; adaptive_energy_greedy; adaptive_energy_sa
+scenarios,Stationary; Capability Drift; Task Shift; Dependency Change
+update_timing,X_25 update first affects episode 26
+ground_truth_boundary,post-hoc evaluation only

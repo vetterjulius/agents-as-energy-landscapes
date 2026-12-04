@@ -1,0 +1,132 @@
+{
+  "run_identifier": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+  "results_dir": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+  "artifacts_dir": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts",
+  "paper_figures_dir": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures",
+  "benchmark_commit": "faf9c6c",
+  "configuration_fingerprint_sha256": "967f931cb17863ffcc6467cc6f8536eab05c7d06ce9710951e5ef136ac5ca4ea",
+  "figures": [
+    {
+      "figure_id": "experimental_design_information_boundary",
+      "manuscript_role": "main",
+      "generator": "make_experimental_design_figure.py",
+      "selected_results_directory": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "input_filenames": [
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\config.json"
+      ],
+      "output_pdf": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\experimental_design_information_boundary.pdf",
+      "output_png": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\experimental_design_information_boundary.png",
+      "plotted_data_csv": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\figure_data\\experimental_design_information_boundary.csv",
+      "run_identifier": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "benchmark_commit": "faf9c6c",
+      "configuration_fingerprint_sha256": "967f931cb17863ffcc6467cc6f8536eab05c7d06ce9710951e5ef136ac5ca4ea",
+      "generation_status": "complete"
+    },
+    {
+      "figure_id": "main_ppee10",
+      "manuscript_role": "main",
+      "generator": "make_paper_figures.py",
+      "selected_results_directory": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "input_filenames": [
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\runs.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\episodes.csv"
+      ],
+      "output_pdf": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\main_ppee10.pdf",
+      "output_png": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\main_ppee10.png",
+      "plotted_data_csv": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\figure_data\\main_ppee10.csv",
+      "run_identifier": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "benchmark_commit": "faf9c6c",
+      "configuration_fingerprint_sha256": "967f931cb17863ffcc6467cc6f8536eab05c7d06ce9710951e5ef136ac5ca4ea",
+      "generation_status": "complete"
+    },
+    {
+      "figure_id": "paired_effects",
+      "manuscript_role": "main",
+      "generator": "make_paper_figures.py",
+      "selected_results_directory": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "input_filenames": [
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\runs.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\episodes.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\tables\\statistical_comparisons.csv"
+      ],
+      "output_pdf": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\paired_effects.pdf",
+      "output_png": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\paired_effects.png",
+      "plotted_data_csv": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\figure_data\\paired_effects.csv",
+      "run_identifier": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "benchmark_commit": "faf9c6c",
+      "configuration_fingerprint_sha256": "967f931cb17863ffcc6467cc6f8536eab05c7d06ce9710951e5ef136ac5ca4ea",
+      "generation_status": "complete"
+    },
+    {
+      "figure_id": "external_energy_trajectories",
+      "manuscript_role": "appendix",
+      "generator": "make_paper_figures.py",
+      "selected_results_directory": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "input_filenames": [
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\runs.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\episodes.csv"
+      ],
+      "output_pdf": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\external_energy_trajectories.pdf",
+      "output_png": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\external_energy_trajectories.png",
+      "plotted_data_csv": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\figure_data\\external_energy_trajectories.csv",
+      "run_identifier": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "benchmark_commit": "faf9c6c",
+      "configuration_fingerprint_sha256": "967f931cb17863ffcc6467cc6f8536eab05c7d06ce9710951e5ef136ac5ca4ea",
+      "generation_status": "complete"
+    },
+    {
+      "figure_id": "internal_state_trajectories",
+      "manuscript_role": "appendix",
+      "generator": "make_paper_figures.py",
+      "selected_results_directory": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "input_filenames": [
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\runs.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\episodes.csv"
+      ],
+      "output_pdf": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\internal_state_trajectories.pdf",
+      "output_png": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\internal_state_trajectories.png",
+      "plotted_data_csv": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\figure_data\\internal_state_trajectories.csv",
+      "run_identifier": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "benchmark_commit": "faf9c6c",
+      "configuration_fingerprint_sha256": "967f931cb17863ffcc6467cc6f8536eab05c7d06ce9710951e5ef136ac5ca4ea",
+      "generation_status": "complete"
+    },
+    {
+      "figure_id": "ppee_distribution",
+      "manuscript_role": "appendix",
+      "generator": "make_paper_figures.py",
+      "selected_results_directory": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "input_filenames": [
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\runs.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\episodes.csv"
+      ],
+      "output_pdf": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\ppee_distribution.pdf",
+      "output_png": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\ppee_distribution.png",
+      "plotted_data_csv": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\figure_data\\ppee_distribution.csv",
+      "run_identifier": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "benchmark_commit": "faf9c6c",
+      "configuration_fingerprint_sha256": "967f931cb17863ffcc6467cc6f8536eab05c7d06ce9710951e5ef136ac5ca4ea",
+      "generation_status": "complete"
+    },
+    {
+      "figure_id": "adaptation_diagnostics",
+      "manuscript_role": "appendix",
+      "generator": "make_paper_figures.py",
+      "selected_results_directory": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "input_filenames": [
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\runs.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results\\episodes.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\tables\\adaptation_diagnostics.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\figure_data\\assignment_churn_by_window.csv",
+        "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\figure_data\\theta_accuracy_by_condition.csv"
+      ],
+      "output_pdf": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\adaptation_diagnostics.pdf",
+      "output_png": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\paper-figures\\adaptation_diagnostics.png",
+      "plotted_data_csv": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\artifacts\\figure_data\\adaptation_diagnostics.csv",
+      "run_identifier": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+      "benchmark_commit": "faf9c6c",
+      "configuration_fingerprint_sha256": "967f931cb17863ffcc6467cc6f8536eab05c7d06ce9710951e5ef136ac5ca4ea",
+      "generation_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "mode": "research",
+  "benchmark_version": "1.2.0",
+  "experiment_id": "controlled_benchmark_paired",
+  "git_commit": "faf9c6c",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "num_agents": 5,
+  "num_tasks": 10,
+  "dim": 8,
+  "num_episodes": 50,
+  "perturb_episode": 25,
+  "pre_window": 10,
+  "post_window": 10,
+  "post_ppee_window": 10,
+  "max_energy_evaluations": 500,
+  "ilp_time_limit_sec": 10.0,
+  "run_ilp_dynamic": false,
+  "scenarios": [
+    "Stationary",
+    "Capability Drift",
+    "Task Shift",
+    "Dependency Change"
+  ],
+  "conditions": [
+    "conventional_greedy",
+    "static_energy_greedy",
+    "static_energy_sa",
+    "adaptive_energy_greedy",
+    "adaptive_energy_sa"
+  ],
+  "solvers": [
+    "Conventional Greedy",
+    "Simulated Annealing",
+    "Energy Greedy"
+  ],
+  "landscapes": [
+    "Conventional",
+    "Static",
+    "Adaptive Full"
+  ],
+  "ablations": [
+    "Static",
+    "kappa-only",
+    "theta-only",
+    "Full"
+  ],
+  "initial_x_mode": "deterministic_round_robin",
+  "sa_temperature_init": 1.0,
+  "sa_min_temperature": 0.01,
+  "sa_cooling_rate": 0.95,
+  "eta_memory": 0.05,
+  "eta_theta": 0.1,
+  "lambda_align": 0.5,
+  "lambda_memory": 0.5,
+  "interaction_weight": 1.0,
+  "cost_weight": 1.0,
+  "risk_weight": 1.0,
+  "output_dir": "D:\\Julius Vetter\\Code\\energy-landscape\\reproductions\\23-11-2026\\results",
+  "verbose_diagnostics": false
+}

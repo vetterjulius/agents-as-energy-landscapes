@@ -1,0 +1,65 @@
+panel,scenario,condition,value
+churn,Capability Drift,B1,0.345
+churn,Dependency Change,B1,0.0
+churn,Stationary,B1,0.0
+churn,Task Shift,B1,0.54
+churn,Capability Drift,B2,0.375
+churn,Dependency Change,B2,0.09
+churn,Stationary,B2,0.01
+churn,Task Shift,B2,0.54
+churn,Capability Drift,B3,0.325
+churn,Dependency Change,B3,0.0
+churn,Stationary,B3,0.0
+churn,Task Shift,B3,0.52
+churn,Capability Drift,B4,0.34
+churn,Dependency Change,B4,0.0
+churn,Stationary,B4,0.01
+churn,Task Shift,B4,0.525
+kappa_movement,Stationary,B1,0.0
+theta_movement,Stationary,B1,0.0
+kappa_movement,Stationary,B2,0.0
+theta_movement,Stationary,B2,0.0
+kappa_movement,Stationary,B3,0.2616372786462307
+theta_movement,Stationary,B3,0.2559051536023616
+kappa_movement,Stationary,B4,0.2596956886351108
+theta_movement,Stationary,B4,0.2291236765682696
+kappa_movement,Capability Drift,B1,0.0
+theta_movement,Capability Drift,B1,0.0
+kappa_movement,Capability Drift,B2,0.0
+theta_movement,Capability Drift,B2,0.0
+kappa_movement,Capability Drift,B3,0.6772874478250742
+theta_movement,Capability Drift,B3,0.2559051536023616
+kappa_movement,Capability Drift,B4,0.6736222270876169
+theta_movement,Capability Drift,B4,0.229457028210163
+kappa_movement,Task Shift,B1,0.0
+theta_movement,Task Shift,B1,0.0
+kappa_movement,Task Shift,B2,0.0
+theta_movement,Task Shift,B2,0.0
+kappa_movement,Task Shift,B3,1.5129824340343476
+theta_movement,Task Shift,B3,3.581140238046646
+kappa_movement,Task Shift,B4,1.5104395270347597
+theta_movement,Task Shift,B4,3.5460527896881104
+kappa_movement,Dependency Change,B1,0.0
+theta_movement,Dependency Change,B1,0.0
+kappa_movement,Dependency Change,B2,0.0
+theta_movement,Dependency Change,B2,0.0
+kappa_movement,Dependency Change,B3,0.2517746176570654
+theta_movement,Dependency Change,B3,0.2938223719596863
+kappa_movement,Dependency Change,B4,0.2511386793106794
+theta_movement,Dependency Change,B4,0.2822058334946632
+final_representation_error,Stationary,B1,0.0
+final_representation_error,Stationary,B2,0.0
+final_representation_error,Stationary,B3,4.882689964771271
+final_representation_error,Stationary,B4,4.854340255260468
+final_representation_error,Capability Drift,B1,0.0
+final_representation_error,Capability Drift,B2,0.0
+final_representation_error,Capability Drift,B3,4.882689964771271
+final_representation_error,Capability Drift,B4,4.853662884235382
+final_representation_error,Task Shift,B1,0.0
+final_representation_error,Task Shift,B2,0.0
+final_representation_error,Task Shift,B3,6.106525850296021
+final_representation_error,Task Shift,B4,6.148034882545471
+final_representation_error,Dependency Change,B1,5.4772257804870605
+final_representation_error,Dependency Change,B2,5.4772257804870605
+final_representation_error,Dependency Change,B3,5.818015122413636
+final_representation_error,Dependency Change,B4,5.826285266876221

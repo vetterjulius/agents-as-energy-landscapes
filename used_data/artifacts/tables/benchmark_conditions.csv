@@ -1,0 +1,6 @@
+ID,condition_id,landscape,solver,adaptation,interaction structure,energy_evaluations_per_episode,notes
+B0,conventional_greedy,None (conventional local allocation),Conventional Greedy,none,no interaction structure,0,per-task argmin of capability-distance - alignment + risk; no kappa/Theta/C
+B1,static_energy_greedy,"Static (kappa_0=0, Theta_0=G_gt pre-change)",Energy Greedy,none,fixed Theta_0,500,steepest-descent local search on static energy landscape
+B2,static_energy_sa,"Static (kappa_0=0, Theta_0=G_gt pre-change)",Simulated Annealing,none,fixed Theta_0,500,single-task-reassignment SA on the same static landscape
+B3,adaptive_energy_greedy,"Adaptive full (kappa_t, Theta_t via EMA)",Energy Greedy,kappa (eta=0.05) + Theta (eta=0.10),learned co-assignment EMA of observed X_t,500,same greedy solver on the adapting landscape
+B4,adaptive_energy_sa,"Adaptive full (kappa_t, Theta_t via EMA)",Simulated Annealing,kappa (eta=0.05) + Theta (eta=0.10),learned co-assignment EMA of observed X_t,500,same SA solver on the adapting landscape

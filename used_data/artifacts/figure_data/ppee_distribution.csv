@@ -1,0 +1,401 @@
+scenario,condition,seed_rank,ppee_10,ecdf
+Stationary,B0,1,0.0,0.05
+Stationary,B0,2,0.0,0.1
+Stationary,B0,3,0.0,0.15
+Stationary,B0,4,0.0,0.2
+Stationary,B0,5,0.0,0.25
+Stationary,B0,6,0.0,0.3
+Stationary,B0,7,0.0,0.35
+Stationary,B0,8,0.0,0.4
+Stationary,B0,9,0.0,0.45
+Stationary,B0,10,0.0,0.5
+Stationary,B0,11,0.0,0.55
+Stationary,B0,12,0.0,0.6
+Stationary,B0,13,0.0,0.65
+Stationary,B0,14,0.0,0.7
+Stationary,B0,15,0.00187349319458,0.75
+Stationary,B0,16,0.0049536228179931,0.8
+Stationary,B0,17,0.0065627098083496,0.85
+Stationary,B0,18,0.0123951435089111,0.9
+Stationary,B0,19,0.0135623216629028,0.95
+Stationary,B0,20,0.0232945680618286,1.0
+Stationary,B1,1,0.0,0.05
+Stationary,B1,2,0.0,0.1
+Stationary,B1,3,0.0,0.15
+Stationary,B1,4,0.0,0.2
+Stationary,B1,5,0.0,0.25
+Stationary,B1,6,0.0,0.3
+Stationary,B1,7,0.0,0.35
+Stationary,B1,8,0.0,0.4
+Stationary,B1,9,0.0,0.45
+Stationary,B1,10,0.0,0.5
+Stationary,B1,11,0.0,0.55
+Stationary,B1,12,0.0,0.6
+Stationary,B1,13,0.0,0.65
+Stationary,B1,14,0.0,0.7
+Stationary,B1,15,0.0,0.75
+Stationary,B1,16,0.0,0.8
+Stationary,B1,17,0.0,0.85
+Stationary,B1,18,0.0,0.9
+Stationary,B1,19,0.0,0.95
+Stationary,B1,20,0.0,1.0
+Stationary,B2,1,0.0,0.05
+Stationary,B2,2,0.0,0.1
+Stationary,B2,3,0.0,0.15
+Stationary,B2,4,0.0,0.2
+Stationary,B2,5,0.0,0.25
+Stationary,B2,6,0.0,0.3
+Stationary,B2,7,0.0,0.35
+Stationary,B2,8,0.0,0.4
+Stationary,B2,9,0.0,0.45
+Stationary,B2,10,0.0,0.5
+Stationary,B2,11,0.0,0.55
+Stationary,B2,12,0.0,0.6
+Stationary,B2,13,0.0,0.65
+Stationary,B2,14,0.0,0.7
+Stationary,B2,15,0.0,0.75
+Stationary,B2,16,0.0,0.8
+Stationary,B2,17,0.0,0.85
+Stationary,B2,18,0.0,0.9
+Stationary,B2,19,0.0,0.95
+Stationary,B2,20,0.0006562709808349,1.0
+Stationary,B3,1,0.0,0.05
+Stationary,B3,2,0.0,0.1
+Stationary,B3,3,0.0,0.15
+Stationary,B3,4,0.0,0.2
+Stationary,B3,5,0.0,0.25
+Stationary,B3,6,0.0,0.3
+Stationary,B3,7,0.0,0.35
+Stationary,B3,8,0.0,0.4
+Stationary,B3,9,0.0,0.45
+Stationary,B3,10,0.0,0.5
+Stationary,B3,11,0.0,0.55
+Stationary,B3,12,0.0,0.6
+Stationary,B3,13,0.0,0.65
+Stationary,B3,14,0.0,0.7
+Stationary,B3,15,0.0,0.75
+Stationary,B3,16,0.0,0.8
+Stationary,B3,17,0.0,0.85
+Stationary,B3,18,0.0,0.9
+Stationary,B3,19,0.0026589632034301,0.95
+Stationary,B3,20,0.0430188179016113,1.0
+Stationary,B4,1,0.0,0.05
+Stationary,B4,2,0.0,0.1
+Stationary,B4,3,0.0,0.15
+Stationary,B4,4,0.0,0.2
+Stationary,B4,5,0.0,0.25
+Stationary,B4,6,0.0,0.3
+Stationary,B4,7,0.0,0.35
+Stationary,B4,8,0.0,0.4
+Stationary,B4,9,0.0,0.45
+Stationary,B4,10,0.0,0.5
+Stationary,B4,11,0.0,0.55
+Stationary,B4,12,0.0,0.6
+Stationary,B4,13,0.0,0.65
+Stationary,B4,14,0.0,0.7
+Stationary,B4,15,0.0,0.75
+Stationary,B4,16,0.0,0.8
+Stationary,B4,17,0.0,0.85
+Stationary,B4,18,0.0,0.9
+Stationary,B4,19,0.0016595244407653,0.95
+Stationary,B4,20,0.0026589632034301,1.0
+Capability Drift,B0,1,0.0,0.05
+Capability Drift,B0,2,0.0,0.1
+Capability Drift,B0,3,0.0,0.15
+Capability Drift,B0,4,0.0,0.2
+Capability Drift,B0,5,0.0,0.25
+Capability Drift,B0,6,0.0,0.3
+Capability Drift,B0,7,0.0,0.35
+Capability Drift,B0,8,0.0,0.4
+Capability Drift,B0,9,0.0,0.45
+Capability Drift,B0,10,0.0,0.5
+Capability Drift,B0,11,0.0,0.55
+Capability Drift,B0,12,0.0,0.6
+Capability Drift,B0,13,0.0,0.65
+Capability Drift,B0,14,0.0,0.7
+Capability Drift,B0,15,0.00187349319458,0.75
+Capability Drift,B0,16,0.0049536228179931,0.8
+Capability Drift,B0,17,0.0065627098083496,0.85
+Capability Drift,B0,18,0.0123951435089111,0.9
+Capability Drift,B0,19,0.0135622024536132,0.95
+Capability Drift,B0,20,0.0232945680618286,1.0
+Capability Drift,B1,1,0.0,0.05
+Capability Drift,B1,2,0.0,0.1
+Capability Drift,B1,3,0.0,0.15
+Capability Drift,B1,4,0.0,0.2
+Capability Drift,B1,5,0.0,0.25
+Capability Drift,B1,6,0.0,0.3
+Capability Drift,B1,7,0.0,0.35
+Capability Drift,B1,8,0.0,0.4
+Capability Drift,B1,9,0.0,0.45
+Capability Drift,B1,10,0.0,0.5
+Capability Drift,B1,11,0.0,0.55
+Capability Drift,B1,12,0.0,0.6
+Capability Drift,B1,13,0.0,0.65
+Capability Drift,B1,14,0.0,0.7
+Capability Drift,B1,15,0.0,0.75
+Capability Drift,B1,16,0.0,0.8
+Capability Drift,B1,17,0.0,0.85
+Capability Drift,B1,18,0.0,0.9
+Capability Drift,B1,19,0.0,0.95
+Capability Drift,B1,20,0.0,1.0
+Capability Drift,B2,1,0.0,0.05
+Capability Drift,B2,2,0.0,0.1
+Capability Drift,B2,3,0.0,0.15
+Capability Drift,B2,4,0.0,0.2
+Capability Drift,B2,5,0.0,0.25
+Capability Drift,B2,6,0.0,0.3
+Capability Drift,B2,7,0.0,0.35
+Capability Drift,B2,8,0.0,0.4
+Capability Drift,B2,9,0.0,0.45
+Capability Drift,B2,10,0.0,0.5
+Capability Drift,B2,11,0.0,0.55
+Capability Drift,B2,12,0.0,0.6
+Capability Drift,B2,13,0.0,0.65
+Capability Drift,B2,14,0.0,0.7
+Capability Drift,B2,15,0.0,0.75
+Capability Drift,B2,16,0.0,0.8
+Capability Drift,B2,17,0.0,0.85
+Capability Drift,B2,18,2.844333648681641e-05,0.9
+Capability Drift,B2,19,0.000187349319458,0.95
+Capability Drift,B2,20,0.0004239201545715,1.0
+Capability Drift,B3,1,0.0,0.05
+Capability Drift,B3,2,0.0,0.1
+Capability Drift,B3,3,0.0,0.15
+Capability Drift,B3,4,0.0,0.2
+Capability Drift,B3,5,0.0,0.25
+Capability Drift,B3,6,0.0,0.3
+Capability Drift,B3,7,0.0,0.35
+Capability Drift,B3,8,0.0,0.4
+Capability Drift,B3,9,0.0,0.45
+Capability Drift,B3,10,0.0,0.5
+Capability Drift,B3,11,0.0,0.55
+Capability Drift,B3,12,0.0,0.6
+Capability Drift,B3,13,0.0,0.65
+Capability Drift,B3,14,0.0,0.7
+Capability Drift,B3,15,0.0,0.75
+Capability Drift,B3,16,0.0,0.8
+Capability Drift,B3,17,0.0,0.85
+Capability Drift,B3,18,0.0,0.9
+Capability Drift,B3,19,0.0026589632034301,0.95
+Capability Drift,B3,20,0.0430188179016113,1.0
+Capability Drift,B4,1,0.0,0.05
+Capability Drift,B4,2,0.0,0.1
+Capability Drift,B4,3,0.0,0.15
+Capability Drift,B4,4,0.0,0.2
+Capability Drift,B4,5,0.0,0.25
+Capability Drift,B4,6,0.0,0.3
+Capability Drift,B4,7,0.0,0.35
+Capability Drift,B4,8,0.0,0.4
+Capability Drift,B4,9,0.0,0.45
+Capability Drift,B4,10,0.0,0.5
+Capability Drift,B4,11,0.0,0.55
+Capability Drift,B4,12,0.0,0.6
+Capability Drift,B4,13,0.0,0.65
+Capability Drift,B4,14,0.0,0.7
+Capability Drift,B4,15,0.0,0.75
+Capability Drift,B4,16,0.0,0.8
+Capability Drift,B4,17,0.0,0.85
+Capability Drift,B4,18,0.0,0.9
+Capability Drift,B4,19,0.0,0.95
+Capability Drift,B4,20,0.0026589632034301,1.0
+Task Shift,B0,1,0.0,0.05
+Task Shift,B0,2,0.0,0.1
+Task Shift,B0,3,0.0,0.15
+Task Shift,B0,4,0.0,0.2
+Task Shift,B0,5,0.0,0.25
+Task Shift,B0,6,0.0,0.3
+Task Shift,B0,7,0.0,0.35
+Task Shift,B0,8,0.0,0.4
+Task Shift,B0,9,0.0,0.45
+Task Shift,B0,10,0.0,0.5
+Task Shift,B0,11,0.0,0.55
+Task Shift,B0,12,0.0,0.6
+Task Shift,B0,13,0.0,0.65
+Task Shift,B0,14,0.0,0.7
+Task Shift,B0,15,0.0085954666137695,0.75
+Task Shift,B0,16,0.0141887664794921,0.8
+Task Shift,B0,17,0.0177946090698242,0.85
+Task Shift,B0,18,0.0261752605438232,0.9
+Task Shift,B0,19,0.0273737907409667,0.95
+Task Shift,B0,20,0.0286409854888916,1.0
+Task Shift,B1,1,0.0,0.05
+Task Shift,B1,2,0.0,0.1
+Task Shift,B1,3,0.0,0.15
+Task Shift,B1,4,0.0,0.2
+Task Shift,B1,5,0.0,0.25
+Task Shift,B1,6,0.0,0.3
+Task Shift,B1,7,0.0,0.35
+Task Shift,B1,8,0.0,0.4
+Task Shift,B1,9,0.0,0.45
+Task Shift,B1,10,0.0,0.5
+Task Shift,B1,11,0.0,0.55
+Task Shift,B1,12,0.0,0.6
+Task Shift,B1,13,0.0,0.65
+Task Shift,B1,14,0.0,0.7
+Task Shift,B1,15,0.0,0.75
+Task Shift,B1,16,0.0,0.8
+Task Shift,B1,17,0.0,0.85
+Task Shift,B1,18,0.0,0.9
+Task Shift,B1,19,0.0,0.95
+Task Shift,B1,20,0.0,1.0
+Task Shift,B2,1,0.0,0.05
+Task Shift,B2,2,0.0,0.1
+Task Shift,B2,3,0.0,0.15
+Task Shift,B2,4,0.0,0.2
+Task Shift,B2,5,0.0,0.25
+Task Shift,B2,6,0.0,0.3
+Task Shift,B2,7,0.0,0.35
+Task Shift,B2,8,0.0,0.4
+Task Shift,B2,9,0.0,0.45
+Task Shift,B2,10,0.0,0.5
+Task Shift,B2,11,0.0,0.55
+Task Shift,B2,12,0.0,0.6
+Task Shift,B2,13,0.0,0.65
+Task Shift,B2,14,0.0,0.7
+Task Shift,B2,15,0.0,0.75
+Task Shift,B2,16,0.0,0.8
+Task Shift,B2,17,0.0,0.85
+Task Shift,B2,18,0.0,0.9
+Task Shift,B2,19,0.0,0.95
+Task Shift,B2,20,0.0,1.0
+Task Shift,B3,1,0.0,0.05
+Task Shift,B3,2,0.0,0.1
+Task Shift,B3,3,0.0,0.15
+Task Shift,B3,4,0.0,0.2
+Task Shift,B3,5,0.0,0.25
+Task Shift,B3,6,0.0,0.3
+Task Shift,B3,7,0.0,0.35
+Task Shift,B3,8,0.0,0.4
+Task Shift,B3,9,0.0,0.45
+Task Shift,B3,10,0.0,0.5
+Task Shift,B3,11,0.0022978782653808,0.55
+Task Shift,B3,12,0.0076112747192382,0.6
+Task Shift,B3,13,0.0082538127899169,0.65
+Task Shift,B3,14,0.0222172737121582,0.7
+Task Shift,B3,15,0.0222725868225097,0.75
+Task Shift,B3,16,0.0267615318298339,0.8
+Task Shift,B3,17,0.0286409854888916,0.85
+Task Shift,B3,18,0.0293822288513183,0.9
+Task Shift,B3,19,0.0404045581817626,0.95
+Task Shift,B3,20,0.1019864082336425,1.0
+Task Shift,B4,1,0.0,0.05
+Task Shift,B4,2,0.0,0.1
+Task Shift,B4,3,0.0,0.15
+Task Shift,B4,4,0.0,0.2
+Task Shift,B4,5,0.0,0.25
+Task Shift,B4,6,0.0,0.3
+Task Shift,B4,7,0.0,0.35
+Task Shift,B4,8,0.0,0.4
+Task Shift,B4,9,0.0,0.45
+Task Shift,B4,10,0.0,0.5
+Task Shift,B4,11,0.0022978782653808,0.55
+Task Shift,B4,12,0.0076112747192382,0.6
+Task Shift,B4,13,0.0082538127899169,0.65
+Task Shift,B4,14,0.0222172737121582,0.7
+Task Shift,B4,15,0.0267615318298339,0.75
+Task Shift,B4,16,0.0286409854888916,0.8
+Task Shift,B4,17,0.0293822288513183,0.85
+Task Shift,B4,18,0.0404045581817626,0.9
+Task Shift,B4,19,0.1019864082336425,0.95
+Task Shift,B4,20,0.1970643997192382,1.0
+Dependency Change,B0,1,0.0,0.05
+Dependency Change,B0,2,0.0,0.1
+Dependency Change,B0,3,0.0,0.15
+Dependency Change,B0,4,0.0,0.2
+Dependency Change,B0,5,0.0,0.25
+Dependency Change,B0,6,0.0,0.3
+Dependency Change,B0,7,0.0,0.35
+Dependency Change,B0,8,0.0046508312225341,0.4
+Dependency Change,B0,9,0.0052169561386108,0.45
+Dependency Change,B0,10,0.0077450275421142,0.5
+Dependency Change,B0,11,0.0078866481781005,0.55
+Dependency Change,B0,12,0.0094212293624877,0.6
+Dependency Change,B0,13,0.0124720335006713,0.65
+Dependency Change,B0,14,0.0142327547073364,0.7
+Dependency Change,B0,15,0.0165773630142211,0.75
+Dependency Change,B0,16,0.0177240371704101,0.8
+Dependency Change,B0,17,0.0188794136047363,0.85
+Dependency Change,B0,18,0.0268045663833618,0.9
+Dependency Change,B0,19,0.043164849281311,0.95
+Dependency Change,B0,20,0.0755763053894043,1.0
+Dependency Change,B1,1,0.0,0.05
+Dependency Change,B1,2,0.0,0.1
+Dependency Change,B1,3,0.0,0.15
+Dependency Change,B1,4,0.0,0.2
+Dependency Change,B1,5,0.0,0.25
+Dependency Change,B1,6,0.0,0.3
+Dependency Change,B1,7,0.0,0.35
+Dependency Change,B1,8,0.0052169561386108,0.4
+Dependency Change,B1,9,0.0077450275421142,0.45
+Dependency Change,B1,10,0.0078866481781005,0.5
+Dependency Change,B1,11,0.0094212293624877,0.55
+Dependency Change,B1,12,0.0142327547073364,0.6
+Dependency Change,B1,13,0.0150902271270751,0.65
+Dependency Change,B1,14,0.0152217149734497,0.7
+Dependency Change,B1,15,0.017532467842102,0.75
+Dependency Change,B1,16,0.0177240371704101,0.8
+Dependency Change,B1,17,0.0188794136047363,0.85
+Dependency Change,B1,18,0.0258084535598754,0.9
+Dependency Change,B1,19,0.0313034057617187,0.95
+Dependency Change,B1,20,0.0567108392715454,1.0
+Dependency Change,B2,1,0.0,0.05
+Dependency Change,B2,2,0.0,0.1
+Dependency Change,B2,3,0.0,0.15
+Dependency Change,B2,4,0.0,0.2
+Dependency Change,B2,5,0.0,0.25
+Dependency Change,B2,6,0.0030915975570678,0.3
+Dependency Change,B2,7,0.0045745134353637,0.35
+Dependency Change,B2,8,0.0052169561386108,0.4
+Dependency Change,B2,9,0.0077450275421142,0.45
+Dependency Change,B2,10,0.0078866481781005,0.5
+Dependency Change,B2,11,0.0094212293624877,0.55
+Dependency Change,B2,12,0.0142327547073364,0.6
+Dependency Change,B2,13,0.0150902271270751,0.65
+Dependency Change,B2,14,0.0152217149734497,0.7
+Dependency Change,B2,15,0.017532467842102,0.75
+Dependency Change,B2,16,0.0177240371704101,0.8
+Dependency Change,B2,17,0.0188794136047363,0.85
+Dependency Change,B2,18,0.0313034057617187,0.9
+Dependency Change,B2,19,0.0408868074417114,0.95
+Dependency Change,B2,20,0.0567108392715454,1.0
+Dependency Change,B3,1,0.0,0.05
+Dependency Change,B3,2,0.0,0.1
+Dependency Change,B3,3,0.0,0.15
+Dependency Change,B3,4,0.0,0.2
+Dependency Change,B3,5,0.0,0.25
+Dependency Change,B3,6,0.0,0.3
+Dependency Change,B3,7,0.0,0.35
+Dependency Change,B3,8,0.0,0.4
+Dependency Change,B3,9,0.0046508312225341,0.45
+Dependency Change,B3,10,0.0052169561386108,0.5
+Dependency Change,B3,11,0.0077450275421142,0.55
+Dependency Change,B3,12,0.0078866481781005,0.6
+Dependency Change,B3,13,0.0120801925659179,0.65
+Dependency Change,B3,14,0.0142327547073364,0.7
+Dependency Change,B3,15,0.0152217149734497,0.75
+Dependency Change,B3,16,0.017532467842102,0.8
+Dependency Change,B3,17,0.0177240371704101,0.85
+Dependency Change,B3,18,0.0188794136047363,0.9
+Dependency Change,B3,19,0.0244265794754028,0.95
+Dependency Change,B3,20,0.0567108392715454,1.0
+Dependency Change,B4,1,0.0,0.05
+Dependency Change,B4,2,0.0,0.1
+Dependency Change,B4,3,0.0,0.15
+Dependency Change,B4,4,0.0,0.2
+Dependency Change,B4,5,0.0,0.25
+Dependency Change,B4,6,0.0,0.3
+Dependency Change,B4,7,0.0,0.35
+Dependency Change,B4,8,0.0046508312225341,0.4
+Dependency Change,B4,9,0.0052169561386108,0.45
+Dependency Change,B4,10,0.0077450275421142,0.5
+Dependency Change,B4,11,0.0078866481781005,0.55
+Dependency Change,B4,12,0.0120801925659179,0.6
+Dependency Change,B4,13,0.0127817392349243,0.65
+Dependency Change,B4,14,0.0142327547073364,0.7
+Dependency Change,B4,15,0.0152217149734497,0.75
+Dependency Change,B4,16,0.017532467842102,0.8
+Dependency Change,B4,17,0.0177240371704101,0.85
+Dependency Change,B4,18,0.0188794136047363,0.9
+Dependency Change,B4,19,0.0244265794754028,0.95
+Dependency Change,B4,20,0.0567108392715454,1.0

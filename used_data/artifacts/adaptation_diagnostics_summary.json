@@ -1,0 +1,834 @@
+{
+  "theta_accuracy": [
+    {
+      "scenario": "Stationary",
+      "condition": "B1",
+      "mean_theta_diff_pre": 0.0,
+      "mean_theta_diff_post": 0.0,
+      "final_theta_diff_mean": 0.0,
+      "mean_theta_norm_pre": 2.5591361701488493,
+      "mean_theta_norm_post": 2.5591361701488493
+    },
+    {
+      "scenario": "Stationary",
+      "condition": "B2",
+      "mean_theta_diff_pre": 0.0,
+      "mean_theta_diff_post": 0.0,
+      "final_theta_diff_mean": 0.0,
+      "mean_theta_norm_pre": 2.5591361701488493,
+      "mean_theta_norm_post": 2.5591361701488493
+    },
+    {
+      "scenario": "Stationary",
+      "condition": "B3",
+      "mean_theta_diff_pre": 3.0642337033152582,
+      "mean_theta_diff_post": 4.772979949474335,
+      "final_theta_diff_mean": 4.882689964771271,
+      "mean_theta_norm_pre": 3.6585009860992432,
+      "mean_theta_norm_post": 4.845001975536347
+    },
+    {
+      "scenario": "Stationary",
+      "condition": "B4",
+      "mean_theta_diff_pre": 3.066371510207653,
+      "mean_theta_diff_post": 4.751331352710724,
+      "final_theta_diff_mean": 4.8543402552604675,
+      "mean_theta_norm_pre": 3.6600614585876463,
+      "mean_theta_norm_post": 4.820587574958801
+    },
+    {
+      "scenario": "Capability Drift",
+      "condition": "B1",
+      "mean_theta_diff_pre": 0.0,
+      "mean_theta_diff_post": 0.0,
+      "final_theta_diff_mean": 0.0,
+      "mean_theta_norm_pre": 2.5591361701488493,
+      "mean_theta_norm_post": 2.5591361701488493
+    },
+    {
+      "scenario": "Capability Drift",
+      "condition": "B2",
+      "mean_theta_diff_pre": 0.0,
+      "mean_theta_diff_post": 0.0,
+      "final_theta_diff_mean": 0.0,
+      "mean_theta_norm_pre": 2.5591361701488493,
+      "mean_theta_norm_post": 2.5591361701488493
+    },
+    {
+      "scenario": "Capability Drift",
+      "condition": "B3",
+      "mean_theta_diff_pre": 3.0642337033152582,
+      "mean_theta_diff_post": 4.772979949474335,
+      "final_theta_diff_mean": 4.882689964771271,
+      "mean_theta_norm_pre": 3.6585009860992432,
+      "mean_theta_norm_post": 4.845001975536347
+    },
+    {
+      "scenario": "Capability Drift",
+      "condition": "B4",
+      "mean_theta_diff_pre": 3.066371510207653,
+      "mean_theta_diff_post": 4.752986839771271,
+      "final_theta_diff_mean": 4.853662884235382,
+      "mean_theta_norm_pre": 3.6600614585876463,
+      "mean_theta_norm_post": 4.822958610057831
+    },
+    {
+      "scenario": "Task Shift",
+      "condition": "B1",
+      "mean_theta_diff_pre": 0.0,
+      "mean_theta_diff_post": 0.0,
+      "final_theta_diff_mean": 0.0,
+      "mean_theta_norm_pre": 2.5591361701488493,
+      "mean_theta_norm_post": 2.5591361701488493
+    },
+    {
+      "scenario": "Task Shift",
+      "condition": "B2",
+      "mean_theta_diff_pre": 0.0,
+      "mean_theta_diff_post": 0.0,
+      "final_theta_diff_mean": 0.0,
+      "mean_theta_norm_pre": 2.5591361701488493,
+      "mean_theta_norm_post": 2.5591361701488493
+    },
+    {
+      "scenario": "Task Shift",
+      "condition": "B3",
+      "mean_theta_diff_pre": 3.0642337033152582,
+      "mean_theta_diff_post": 5.300450299263001,
+      "final_theta_diff_mean": 6.106525850296021,
+      "mean_theta_norm_pre": 3.6585009860992432,
+      "mean_theta_norm_post": 5.688621987819672
+    },
+    {
+      "scenario": "Task Shift",
+      "condition": "B4",
+      "mean_theta_diff_pre": 3.066371510207653,
+      "mean_theta_diff_post": 5.336111485481262,
+      "final_theta_diff_mean": 6.148034882545471,
+      "mean_theta_norm_pre": 3.6600614585876463,
+      "mean_theta_norm_post": 5.733115002155304
+    },
+    {
+      "scenario": "Dependency Change",
+      "condition": "B1",
+      "mean_theta_diff_pre": 0.0,
+      "mean_theta_diff_post": 5.4772257804870605,
+      "final_theta_diff_mean": 5.4772257804870605,
+      "mean_theta_norm_pre": 3.1622776985168457,
+      "mean_theta_norm_post": 3.1622776985168457
+    },
+    {
+      "scenario": "Dependency Change",
+      "condition": "B2",
+      "mean_theta_diff_pre": 0.0,
+      "mean_theta_diff_post": 5.4772257804870605,
+      "final_theta_diff_mean": 5.4772257804870605,
+      "mean_theta_norm_pre": 3.1622776985168457,
+      "mean_theta_norm_post": 3.1622776985168457
+    },
+    {
+      "scenario": "Dependency Change",
+      "condition": "B3",
+      "mean_theta_diff_pre": 3.247125829935074,
+      "mean_theta_diff_post": 5.757553101539612,
+      "final_theta_diff_mean": 5.818015122413636,
+      "mean_theta_norm_pre": 3.7377437386512757,
+      "mean_theta_norm_post": 4.799804952144623
+    },
+    {
+      "scenario": "Dependency Change",
+      "condition": "B4",
+      "mean_theta_diff_pre": 3.25543755030632,
+      "mean_theta_diff_post": 5.775793968200683,
+      "final_theta_diff_mean": 5.826285266876221,
+      "mean_theta_norm_pre": 3.740038161754608,
+      "mean_theta_norm_post": 4.801828959941864
+    }
+  ],
+  "theta_accuracy_tests": [
+    {
+      "scenario": "Stationary",
+      "comparison": "B3-B1",
+      "mean_final_theta_diff_A_minus_B": 4.882689964771271,
+      "median": 4.963111162185669,
+      "permutation_p": 1.9073486328125e-06,
+      "wins_A_lower_error": 0,
+      "wins_B_lower_error": 20,
+      "ties": 0
+    },
+    {
+      "scenario": "Stationary",
+      "comparison": "B4-B2",
+      "mean_final_theta_diff_A_minus_B": 4.8543402552604675,
+      "median": 4.920425653457642,
+      "permutation_p": 1.9073486328125e-06,
+      "wins_A_lower_error": 0,
+      "wins_B_lower_error": 20,
+      "ties": 0
+    },
+    {
+      "scenario": "Capability Drift",
+      "comparison": "B3-B1",
+      "mean_final_theta_diff_A_minus_B": 4.882689964771271,
+      "median": 4.963111162185669,
+      "permutation_p": 1.9073486328125e-06,
+      "wins_A_lower_error": 0,
+      "wins_B_lower_error": 20,
+      "ties": 0
+    },
+    {
+      "scenario": "Capability Drift",
+      "comparison": "B4-B2",
+      "mean_final_theta_diff_A_minus_B": 4.853662884235382,
+      "median": 4.920425653457642,
+      "permutation_p": 1.9073486328125e-06,
+      "wins_A_lower_error": 0,
+      "wins_B_lower_error": 20,
+      "ties": 0
+    },
+    {
+      "scenario": "Task Shift",
+      "comparison": "B3-B1",
+      "mean_final_theta_diff_A_minus_B": 6.106525850296021,
+      "median": 5.87962532043457,
+      "permutation_p": 1.9073486328125e-06,
+      "wins_A_lower_error": 0,
+      "wins_B_lower_error": 20,
+      "ties": 0
+    },
+    {
+      "scenario": "Task Shift",
+      "comparison": "B4-B2",
+      "mean_final_theta_diff_A_minus_B": 6.148034882545471,
+      "median": 5.961245775222778,
+      "permutation_p": 1.9073486328125e-06,
+      "wins_A_lower_error": 0,
+      "wins_B_lower_error": 20,
+      "ties": 0
+    },
+    {
+      "scenario": "Dependency Change",
+      "comparison": "B3-B1",
+      "mean_final_theta_diff_A_minus_B": 0.34078934192657473,
+      "median": 0.3400287628173828,
+      "permutation_p": 0.03834724426269531,
+      "wins_A_lower_error": 7,
+      "wins_B_lower_error": 13,
+      "ties": 0
+    },
+    {
+      "scenario": "Dependency Change",
+      "comparison": "B4-B2",
+      "mean_final_theta_diff_A_minus_B": 0.3490594863891602,
+      "median": 0.3400287628173828,
+      "permutation_p": 0.03429985046386719,
+      "wins_A_lower_error": 6,
+      "wins_B_lower_error": 14,
+      "ties": 0
+    }
+  ],
+  "churn_paired": [
+    {
+      "scenario": "Stationary",
+      "comparison": "B3-B1",
+      "mean_churn_diff": 0.004,
+      "churn_perm_p": 0.5,
+      "mean_conflicts_diff": 0.074,
+      "conflicts_perm_p": 1.0,
+      "mean_kappa_norm_diff": 2.194049429893494,
+      "kappa_perm_p": 1.9073486328125e-06,
+      "mean_theta_accuracy_diff": 4.882689964771271,
+      "theta_accuracy_perm_p": 1.9073486328125e-06,
+      "wins_churn_a_higher": 2,
+      "wins_churn_b_higher": 0,
+      "ties": 18
+    },
+    {
+      "scenario": "Stationary",
+      "comparison": "B4-B2",
+      "mean_churn_diff": -0.019,
+      "churn_perm_p": 0.203125,
+      "mean_conflicts_diff": 0.0020000000000000018,
+      "conflicts_perm_p": 1.0,
+      "mean_kappa_norm_diff": 2.1976153373718263,
+      "kappa_perm_p": 1.9073486328125e-06,
+      "mean_theta_accuracy_diff": 4.8543402552604675,
+      "theta_accuracy_perm_p": 1.9073486328125e-06,
+      "wins_churn_a_higher": 1,
+      "wins_churn_b_higher": 6,
+      "ties": 13
+    },
+    {
+      "scenario": "Capability Drift",
+      "comparison": "B3-B1",
+      "mean_churn_diff": 0.0,
+      "churn_perm_p": 1.0,
+      "mean_conflicts_diff": 0.074,
+      "conflicts_perm_p": 1.0,
+      "mean_kappa_norm_diff": 2.0939137399196626,
+      "kappa_perm_p": 1.9073486328125e-06,
+      "mean_theta_accuracy_diff": 4.882689964771271,
+      "theta_accuracy_perm_p": 1.9073486328125e-06,
+      "wins_churn_a_higher": 0,
+      "wins_churn_b_higher": 0,
+      "ties": 20
+    },
+    {
+      "scenario": "Capability Drift",
+      "comparison": "B4-B2",
+      "mean_churn_diff": -0.025999999999999995,
+      "churn_perm_p": 0.0546875,
+      "mean_conflicts_diff": 0.0040000000000000036,
+      "conflicts_perm_p": 0.75,
+      "mean_kappa_norm_diff": 2.097815865278244,
+      "kappa_perm_p": 1.9073486328125e-06,
+      "mean_theta_accuracy_diff": 4.853662884235382,
+      "theta_accuracy_perm_p": 1.9073486328125e-06,
+      "wins_churn_a_higher": 1,
+      "wins_churn_b_higher": 7,
+      "ties": 12
+    },
+    {
+      "scenario": "Task Shift",
+      "comparison": "B3-B1",
+      "mean_churn_diff": -6.938893903907229e-19,
+      "churn_perm_p": 1.0,
+      "mean_conflicts_diff": -0.22599999999999998,
+      "conflicts_perm_p": 0.375,
+      "mean_kappa_norm_diff": 3.339424991607666,
+      "kappa_perm_p": 1.9073486328125e-06,
+      "mean_theta_accuracy_diff": 6.106525850296021,
+      "theta_accuracy_perm_p": 1.9073486328125e-06,
+      "wins_churn_a_higher": 2,
+      "wins_churn_b_higher": 3,
+      "ties": 15
+    },
+    {
+      "scenario": "Task Shift",
+      "comparison": "B4-B2",
+      "mean_churn_diff": -0.019999999999999997,
+      "churn_perm_p": 0.078125,
+      "mean_conflicts_diff": -0.144,
+      "conflicts_perm_p": 0.6875,
+      "mean_kappa_norm_diff": 3.3313565373420717,
+      "kappa_perm_p": 1.9073486328125e-06,
+      "mean_theta_accuracy_diff": 6.148034882545471,
+      "theta_accuracy_perm_p": 1.9073486328125e-06,
+      "wins_churn_a_higher": 1,
+      "wins_churn_b_higher": 6,
+      "ties": 13
+    },
+    {
+      "scenario": "Dependency Change",
+      "comparison": "B3-B1",
+      "mean_churn_diff": 0.004,
+      "churn_perm_p": 0.125,
+      "mean_conflicts_diff": 0.01200000000000001,
+      "conflicts_perm_p": 1.0,
+      "mean_kappa_norm_diff": 2.110920062661171,
+      "kappa_perm_p": 1.9073486328125e-06,
+      "mean_theta_accuracy_diff": 0.34078934192657473,
+      "theta_accuracy_perm_p": 0.03834724426269531,
+      "wins_churn_a_higher": 4,
+      "wins_churn_b_higher": 0,
+      "ties": 16
+    },
+    {
+      "scenario": "Dependency Change",
+      "comparison": "B4-B2",
+      "mean_churn_diff": -0.08700000000000001,
+      "churn_perm_p": 0.0546875,
+      "mean_conflicts_diff": -0.03199999999999999,
+      "conflicts_perm_p": 0.96875,
+      "mean_kappa_norm_diff": 2.1188182502985002,
+      "kappa_perm_p": 1.9073486328125e-06,
+      "mean_theta_accuracy_diff": 0.3490594863891602,
+      "theta_accuracy_perm_p": 0.03429985046386719,
+      "wins_churn_a_higher": 3,
+      "wins_churn_b_higher": 7,
+      "ties": 10
+    }
+  ],
+  "diagnostics_tests_selected": [
+    {
+      "scenario": "Stationary",
+      "metric": "kappa movement ep25-34",
+      "comparison": "B3-B1",
+      "mean_diff": 0.2616372786462307,
+      "median_diff": 0.259280651807785,
+      "ci95_low": 0.22833844493600647,
+      "ci95_high": 0.29493611235645495,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "kappa movement ep25-34",
+      "comparison": "B4-B2",
+      "mean_diff": 0.25969568863511083,
+      "median_diff": 0.259280651807785,
+      "ci95_low": 0.227502796297157,
+      "ci95_high": 0.2918885809730647,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "theta movement ep25-34",
+      "comparison": "B3-B1",
+      "mean_diff": 0.25590515360236166,
+      "median_diff": 0.23340305685997004,
+      "ci95_low": 0.20384722955341844,
+      "ci95_high": 0.3079630776513049,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "theta movement ep25-34",
+      "comparison": "B4-B2",
+      "mean_diff": 0.22912367656826968,
+      "median_diff": 0.23139566928148264,
+      "ci95_low": 0.21391090510280683,
+      "ci95_high": 0.24433644803373253,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "recovery_time (25 = censored)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "recovery_time (25 = censored)",
+      "comparison": "B4-B2",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "late-window reconfig (stability)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "late-window reconfig (stability)",
+      "comparison": "B4-B2",
+      "mean_diff": -0.01,
+      "median_diff": 0.0,
+      "ci95_low": -0.054740091522857706,
+      "ci95_high": 0.0347400915228577,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "late-window energy std (convergence)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "late-window energy std (convergence)",
+      "comparison": "B4-B2",
+      "mean_diff": -4.158496856689502e-05,
+      "median_diff": 0.0,
+      "ci95_low": -0.000777347318606033,
+      "ci95_high": 0.000694177381472243,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "mean co-assignment conflicts",
+      "comparison": "B3-B1",
+      "mean_diff": 0.074,
+      "median_diff": 0.0,
+      "ci95_low": -0.07103999999999995,
+      "ci95_high": 0.21903999999999996,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Stationary",
+      "metric": "mean co-assignment conflicts",
+      "comparison": "B4-B2",
+      "mean_diff": 0.0020000000000000018,
+      "median_diff": 0.0,
+      "ci95_low": -0.006948018304571549,
+      "ci95_high": 0.010948018304571552,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "kappa movement ep25-34",
+      "comparison": "B3-B1",
+      "mean_diff": 0.6772874478250742,
+      "median_diff": 0.6947300136089325,
+      "ci95_low": 0.5313304414123309,
+      "ci95_high": 0.8232444542378176,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "kappa movement ep25-34",
+      "comparison": "B4-B2",
+      "mean_diff": 0.6736222270876169,
+      "median_diff": 0.6947300136089325,
+      "ci95_low": 0.5263531796342247,
+      "ci95_high": 0.8208912745410091,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "theta movement ep25-34",
+      "comparison": "B3-B1",
+      "mean_diff": 0.25590515360236166,
+      "median_diff": 0.23340305685997004,
+      "ci95_low": 0.20384722955341844,
+      "ci95_high": 0.3079630776513049,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "theta movement ep25-34",
+      "comparison": "B4-B2",
+      "mean_diff": 0.22945702821016306,
+      "median_diff": 0.23139566928148264,
+      "ci95_low": 0.2143461357414906,
+      "ci95_high": 0.2445679206788355,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "recovery_time (25 = censored)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "recovery_time (25 = censored)",
+      "comparison": "B4-B2",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "late-window reconfig (stability)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "late-window reconfig (stability)",
+      "comparison": "B4-B2",
+      "mean_diff": 0.005,
+      "median_diff": 0.0,
+      "ci95_low": -0.01737004576142885,
+      "ci95_high": 0.027370045761428853,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "late-window energy std (convergence)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "late-window energy std (convergence)",
+      "comparison": "B4-B2",
+      "mean_diff": 0.0002371734380722,
+      "median_diff": 0.0,
+      "ci95_low": -0.00022768650054931193,
+      "ci95_high": 0.0007020333766937119,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "mean co-assignment conflicts",
+      "comparison": "B3-B1",
+      "mean_diff": 0.074,
+      "median_diff": 0.0,
+      "ci95_low": -0.07103999999999995,
+      "ci95_high": 0.21903999999999996,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Capability Drift",
+      "metric": "mean co-assignment conflicts",
+      "comparison": "B4-B2",
+      "mean_diff": 0.0040000000000000036,
+      "median_diff": 0.0,
+      "ci95_low": -0.005685861644142649,
+      "ci95_high": 0.013685861644142656,
+      "permutation_p": 0.75
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "kappa movement ep25-34",
+      "comparison": "B3-B1",
+      "mean_diff": 1.5129824340343476,
+      "median_diff": 1.6652952432632446,
+      "ci95_low": 1.2565944148828136,
+      "ci95_high": 1.7693704531858816,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "kappa movement ep25-34",
+      "comparison": "B4-B2",
+      "mean_diff": 1.5104395270347595,
+      "median_diff": 1.6652952432632446,
+      "ci95_low": 1.2549845101578867,
+      "ci95_high": 1.7658945439116323,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "theta movement ep25-34",
+      "comparison": "B3-B1",
+      "mean_diff": 3.581140238046646,
+      "median_diff": 3.566365361213684,
+      "ci95_low": 3.074799933680175,
+      "ci95_high": 4.087480542413116,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "theta movement ep25-34",
+      "comparison": "B4-B2",
+      "mean_diff": 3.5460527896881104,
+      "median_diff": 3.500372052192688,
+      "ci95_low": 3.050167913976818,
+      "ci95_high": 4.041937665399403,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "recovery_time (25 = censored)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "recovery_time (25 = censored)",
+      "comparison": "B4-B2",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "late-window reconfig (stability)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "late-window reconfig (stability)",
+      "comparison": "B4-B2",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "late-window energy std (convergence)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "late-window energy std (convergence)",
+      "comparison": "B4-B2",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "mean co-assignment conflicts",
+      "comparison": "B3-B1",
+      "mean_diff": -0.22599999999999998,
+      "median_diff": 0.0,
+      "ci95_low": -0.6550480080118626,
+      "ci95_high": 0.20304800801186262,
+      "permutation_p": 0.375
+    },
+    {
+      "scenario": "Task Shift",
+      "metric": "mean co-assignment conflicts",
+      "comparison": "B4-B2",
+      "mean_diff": -0.144,
+      "median_diff": 0.0,
+      "ci95_low": -0.6219185805134594,
+      "ci95_high": 0.33391858051345935,
+      "permutation_p": 0.6875
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "kappa movement ep25-34",
+      "comparison": "B3-B1",
+      "mean_diff": 0.2517746176570654,
+      "median_diff": 0.24767053127288813,
+      "ci95_low": 0.21426488908387553,
+      "ci95_high": 0.28928434623025523,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "kappa movement ep25-34",
+      "comparison": "B4-B2",
+      "mean_diff": 0.25113867931067946,
+      "median_diff": 0.24767053127288813,
+      "ci95_low": 0.21373962678698447,
+      "ci95_high": 0.2885377318343745,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "theta movement ep25-34",
+      "comparison": "B3-B1",
+      "mean_diff": 0.2938223719596863,
+      "median_diff": 0.2429214566946029,
+      "ci95_low": 0.23382503226550627,
+      "ci95_high": 0.35381971165386633,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "theta movement ep25-34",
+      "comparison": "B4-B2",
+      "mean_diff": 0.2822058334946632,
+      "median_diff": 0.2429214566946029,
+      "ci95_low": 0.23094941121307494,
+      "ci95_high": 0.3334622557762515,
+      "permutation_p": 1.9073486328125e-06
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "recovery_time (25 = censored)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "recovery_time (25 = censored)",
+      "comparison": "B4-B2",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "late-window reconfig (stability)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "late-window reconfig (stability)",
+      "comparison": "B4-B2",
+      "mean_diff": -0.065,
+      "median_diff": 0.0,
+      "ci95_low": -0.22976951046521732,
+      "ci95_high": 0.09976951046521731,
+      "permutation_p": 0.75
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "late-window energy std (convergence)",
+      "comparison": "B3-B1",
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "late-window energy std (convergence)",
+      "comparison": "B4-B2",
+      "mean_diff": 0.00017515126867521507,
+      "median_diff": 0.0,
+      "ci95_low": -0.0014630105146825109,
+      "ci95_high": 0.0018133130520329409,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "mean co-assignment conflicts",
+      "comparison": "B3-B1",
+      "mean_diff": 0.01200000000000001,
+      "median_diff": 0.0,
+      "ci95_low": -0.20473922939305372,
+      "ci95_high": 0.22873922939305374,
+      "permutation_p": 1.0
+    },
+    {
+      "scenario": "Dependency Change",
+      "metric": "mean co-assignment conflicts",
+      "comparison": "B4-B2",
+      "mean_diff": -0.03199999999999999,
+      "median_diff": 0.0,
+      "ci95_low": -0.28390946677850676,
+      "ci95_high": 0.2199094667785068,
+      "permutation_p": 0.96875
+    }
+  ]
+}

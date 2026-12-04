@@ -1,0 +1,36 @@
+parameter,value
+experiment_id,controlled_benchmark_paired
+benchmark_version,1.2.0
+git_commit,faf9c6c
+agents (N),5
+tasks (M),10
+embedding dimension (d),8
+episodes per trajectory,50
+perturbation episode,25
+pre-window (episodes),15-24
+post-window (episodes),25-34
+primary metric,"PPEE_10 (mean over episodes 25-34 of max(0, external_energy - reference_energy))"
+reference energy,"exact optimum of the episode-25 problem instance (MILP, is_optimal=True for all 400 runs)"
+seeds,"42..61 (20 seeds, paired across conditions)"
+scenarios,Stationary; Capability Drift; Task Shift; Dependency Change
+conditions,conventional_greedy; static_energy_greedy; static_energy_sa; adaptive_energy_greedy; adaptive_energy_sa
+energy evaluation budget per episode (B1-B4),500
+energy evaluations B0,0 (by design)
+initial assignment,"deterministic round-robin, identical for all solvers, no warm start"
+adaptation rate eta_memory (kappa),0.05
+adaptation rate eta_theta (Theta),0.1
+lambda_align,0.5
+lambda_memory,0.5
+interaction_weight,1.0
+cost_weight,1.0
+risk_weight,1.0
+SA temperature_init,1.0
+SA min_temperature,0.01
+SA cooling_rate,0.95
+SA move proposal,uniform random single-task reassignment; best-of-run kept
+Energy Greedy neighborhood,1-move steepest descent (M x (N-1) candidates per pass)
+ILP reference time limit (s),10.0
+multiplicity correction,Holm-Bonferroni within pre-specified hypothesis family
+total runs,5 conditions x 4 scenarios x 20 seeds = 400
+total episode solves,"400 x 50 = 20,000"
+total energy evaluations (B1-B4),"6,955,387 (B1: 1,480,900; B2: 2,000,000; B3: 1,474,487; B4: 2,000,000)"

@@ -37,6 +37,10 @@ sign-flip analysis in `artifacts/tables/statistical_comparisons.csv`, with all
 pre-specified test family. `results/statistics.csv` is not used for the
 paper's inferential results.
 
+## Versioned results
+
+The final results are in the [used_data](used_data) directory. Please see the [README](used_data/README.md).
+
 ## Example LLM-implementation
 
 For instrucitons on how to run the transfer example with LLM calls, please refer to the corresponding [README](minimal_llm_poc/README.md)
